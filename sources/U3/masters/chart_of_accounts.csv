@@ -1,0 +1,845 @@
+"ID","Disable","Account Name","Account Number","Is Group","Company","Root Type","Report Type","Currency","Parent Account","Account Type","Tax Rate","Frozen","Balance must be","Old Parent","Include in gross"
+"Application of Funds (Assets) - U3",0,"Application of Funds (Assets)","",1,"Unit-3","Asset","Balance Sheet","INR","","",0.0,"No","","",0
+"Current Assets - U3",0,"Current Assets","",1,"Unit-3","Asset","Balance Sheet","INR","Application of Funds (Assets) - U3","",0.0,"No","","",0
+"Accounts Receivable - U3",0,"Accounts Receivable","",1,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","",0.0,"No","","",0
+"Debtors - U3",0,"Debtors","",0,"Unit-3","Asset","Balance Sheet","INR","Accounts Receivable - U3","Receivable",0.0,"No","","",0
+"CESS - U3",0,"CESS","",0,"Unit-3","Asset","Balance Sheet","INR","Accounts Receivable - U3","",0.0,"No","","Accounts Receivable - U3",0
+"Bank Accounts - U3",0,"Bank Accounts","",1,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","Bank",0.0,"No","","",0
+"Bank Account - U3",0,"Bank Account","",0,"Unit-3","Asset","Balance Sheet","INR","Bank Accounts - U3","Bank",0.0,"No","","",0
+"HDFC Account - 50200091700571 - U3",0,"HDFC Account - 50200091700571","",0,"Unit-3","Asset","Balance Sheet","INR","Bank Accounts - U3","",0.0,"No","","Bank Accounts - U3",0
+"IcIcI 112005003383 - U3",0,"IcIcI 112005003383","",0,"Unit-3","Asset","Balance Sheet","INR","Bank Accounts - U3","Bank",0.0,"No","","Bank Accounts - U3",0
+"Cash In Hand - U3",0,"Cash In Hand","",1,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","Cash",0.0,"No","","",0
+"Cash - U3",0,"Cash","",0,"Unit-3","Asset","Balance Sheet","INR","Cash In Hand - U3","Cash",0.0,"No","","",0
+"Loans and Advances (Assets) - U3",0,"Loans and Advances (Assets)","",1,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","",0.0,"No","","",0
+"Duties and Taxes (GST) - U3",0,"Duties and Taxes (GST)","",1,"Unit-3","Asset","Balance Sheet","INR","Loans and Advances (Assets) - U3","",0.0,"No","","Loans and Advances (Assets) - U3",0
+"CGST  Reverse Charges - U3",0,"CGST  Reverse Charges","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"CGST - Input - U3",0,"CGST - Input","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"CGST - Output - U3",0,"CGST - Output","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"CGST - Reverser Charges Payables - U3",0,"CGST - Reverser Charges Payables","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"IGST - Input - U3",0,"IGST - Input","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"IGST - output - U3",0,"IGST - output","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"IGST - Reverser Charges Payables - U3",0,"IGST - Reverser Charges Payables","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"IGST reverse charges - U3",0,"IGST reverse charges","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"SGST - Output - U3",0,"SGST - Output","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"SGST -Reverser Charges Payables - U3",0,"SGST -Reverser Charges Payables","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"SGST Reverse Charges - U3",0,"SGST Reverse Charges","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"SGST- input - U3",0,"SGST- input","",0,"Unit-3","Asset","Balance Sheet","INR","Duties and Taxes (GST) - U3","",0.0,"No","","Duties and Taxes (GST) - U3",0
+"Differed Revenue Account - U3",0,"Differed Revenue Account","",0,"Unit-3","Asset","Balance Sheet","INR","Loans and Advances (Assets) - U3","",0.0,"No","","Loans and Advances (Assets) - U3",0
+"Securities and Deposits - U3",0,"Securities and Deposits","",1,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","",0.0,"No","","",0
+"Earnest Money - U3",0,"Earnest Money","",0,"Unit-3","Asset","Balance Sheet","INR","Securities and Deposits - U3","",0.0,"No","","",0
+"Stock Assets - U3",0,"Stock Assets","",1,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","Stock",0.0,"No","","",0
+"Stock In Hand - U3",0,"Stock In Hand","",0,"Unit-3","Asset","Balance Sheet","INR","Stock Assets - U3","Stock",0.0,"No","","",0
+"Stock - Raw material domestic - U3",0,"Stock - Raw material domestic","",0,"Unit-3","Asset","Balance Sheet","INR","Stock Assets - U3","",0.0,"No","","Stock Assets - U3",0
+"Stock - Stores & Spares Imported - U3",0,"Stock - Stores & Spares Imported","",0,"Unit-3","Asset","Balance Sheet","INR","Stock Assets - U3","",0.0,"No","","Stock Assets - U3",0
+"Tax Assets - U3",0,"Tax Assets","",1,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","",0.0,"No","","",0
+"Input Tax CGST - U3",0,"Input Tax CGST","",0,"Unit-3","Asset","Balance Sheet","INR","Tax Assets - U3","Tax",9.0,"No","","",0
+"Input Tax IGST - U3",0,"Input Tax IGST","",0,"Unit-3","Asset","Balance Sheet","INR","Tax Assets - U3","Tax",18.0,"No","","",0
+"Input Tax SGST - U3",0,"Input Tax SGST","",0,"Unit-3","Asset","Balance Sheet","INR","Tax Assets - U3","Tax",9.0,"No","","",0
+"Output Tax CGST Refund - U3",0,"Output Tax CGST Refund","",0,"Unit-3","Asset","Balance Sheet","INR","Tax Assets - U3","Tax",-9.0,"No","","",0
+"Output Tax IGST Refund - U3",0,"Output Tax IGST Refund","",0,"Unit-3","Asset","Balance Sheet","INR","Tax Assets - U3","Tax",-18.0,"No","","",0
+"Output Tax SGST Refund - U3",0,"Output Tax SGST Refund","",0,"Unit-3","Asset","Balance Sheet","INR","Tax Assets - U3","Tax",-9.0,"No","","",0
+"Sundry Debtors - U3",0,"Sundry Debtors","",1,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","",0.0,"No","","Current Assets - U3",0
+"Adv from Sundry Debtors - U3",0,"Adv from Sundry Debtors","",1,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - U3","",0.0,"No","","Sundry Debtors - U3",0
+"abhijithrpillai - U3",0,"abhijithrpillai","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"ADITYA MUKHERJEE - U3",0,"ADITYA MUKHERJEE","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Advance From New Customers - U3",0,"Advance From New Customers","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"AKASH KUMAR - U3",0,"AKASH KUMAR","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Auro Realty Pvt Ltd - U3",0,"Auro Realty Pvt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Bharathi - U3",0,"Bharathi","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"CHANDAN KALRA - U3",0,"CHANDAN KALRA","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"DOYEN CONSTRUCT - U3",0,"DOYEN CONSTRUCT","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"G. Gopi reddy - U3",0,"G. Gopi reddy","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"GOGULAMUDI VAMSHI - U3",0,"GOGULAMUDI VAMSHI","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"GVS KARTHIK - U3",0,"GVS KARTHIK","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"GWALIOR-Kishore Prestige Tranquil - U3",0,"GWALIOR-Kishore Prestige Tranquil","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Jandhyala Indira - U3",0,"Jandhyala Indira","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"KILARU VIJETHA-Ravi Farm House - U3",0,"KILARU VIJETHA-Ravi Farm House","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Krishna Reddy-7331134657 - U3",0,"Krishna Reddy-7331134657","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"krthippani - U3",0,"krthippani","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"LAKSHMI PRASAD-Prestige Beverly Hills - U3",0,"LAKSHMI PRASAD-Prestige Beverly Hills","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Mr Navya Swamy - U3",0,"Mr Navya Swamy","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"MUKKAMALA SURENDAR - U3",0,"MUKKAMALA SURENDAR","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Neha Gupta-Prestige Beverly Hills - U3",0,"Neha Gupta-Prestige Beverly Hills","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Nukala Sarat  Chandra - U3",0,"Nukala Sarat  Chandra","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"PADALARAMAKANTH-Ramakanth - U3",0,"PADALARAMAKANTH-Ramakanth","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"PVR INFRA-Shilpalaya Madhu - U3",0,"PVR INFRA-Shilpalaya Madhu","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"RACHAKONDA MAHENDAR - U3",0,"RACHAKONDA MAHENDAR","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"RAGHAVENDRA K P-Dr Preethi - U3",0,"RAGHAVENDRA K P-Dr Preethi","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"ROHIT ASHRIT - U3",0,"ROHIT ASHRIT","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"sanjeshgupta - U3",0,"sanjeshgupta","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"SECUNDERABAD PRINTED CARTONS LIMITED - U3",0,"SECUNDERABAD PRINTED CARTONS LIMITED","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"SERENE TREE INFRA LLP-Chetana - U3",0,"SERENE TREE INFRA LLP-Chetana","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Sreejith Beverl - U3",0,"Sreejith Beverl","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"SREEJITH S-Sreejith - U3",0,"SREEJITH S-Sreejith","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"SRINIVAS REDDY-Madhavi - U3",0,"SRINIVAS REDDY-Madhavi","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"STUDIO CAHAYA-TEJA - U3",0,"STUDIO CAHAYA-TEJA","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"VADDADI PRANEET-Dr Praneeth - U3",0,"VADDADI PRANEET-Dr Praneeth","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"VELAGAPALLI VIKRANTH-Shiva Sankar - U3",0,"VELAGAPALLI VIKRANTH-Shiva Sankar","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Vishnu-Kondapur - U3",0,"Vishnu-Kondapur","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"sreeleela rayala - U3",0,"sreeleela rayala","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Auro Realty Private Limited - U3",0,"Auro Realty Private Limited","",0,"Unit-3","Asset","Balance Sheet","INR","Adv from Sundry Debtors - U3","Receivable",0.0,"No","","Adv from Sundry Debtors - U3",0
+"Sundry Debtors - Domestic - U3",0,"Sundry Debtors - Domestic","",1,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - U3","",0.0,"No","","Sundry Debtors - U3",0
+"A.RAMA RAO - U3",0,"A.RAMA RAO","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"ADARSH SINGH - U3",0,"ADARSH SINGH","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"ADITYARAM VENKA - U3",0,"ADITYARAM VENKA","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Ajay Kumar Pendyala - U3",0,"Ajay Kumar Pendyala","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Akkineni Nagachaitanya - U3",0,"Akkineni Nagachaitanya","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Amarpreet Kaur - U3",0,"Amarpreet Kaur","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"AMIT KUMAR MALL - U3",0,"AMIT KUMAR MALL","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"ANOOP MODEAM - U3",0,"ANOOP MODEAM","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Archean Marbles & Tiles Pvt.Ltd - U3",0,"Archean Marbles & Tiles Pvt.Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"ASHISH KUMAR - U3",0,"ASHISH KUMAR","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"B VENKATESWARLU - U3",0,"B VENKATESWARLU","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"B.Vivekananda - U3",0,"B.Vivekananda","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Bala Dastagiri Reddy Moola - U3",0,"Bala Dastagiri Reddy Moola","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"bbgrolemodel - U3",0,"bbgrolemodel","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Bharadwaj Turlapati - U3",0,"Bharadwaj Turlapati","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Bharathi Pendyala - U3",0,"Bharathi Pendyala","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"BHAVANA THUDI - U3",0,"BHAVANA THUDI","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"CHAKRAVARTHY SR - U3",0,"CHAKRAVARTHY SR","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Charan - U3",0,"Charan","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Cherry Hill Interiors Pvt Ltd - U3",0,"Cherry Hill Interiors Pvt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"CHETANARGK - U3",0,"CHETANARGK","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"COMFORT HOMES - U3",0,"COMFORT HOMES","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"CSR Kalyan Nadhan - U3",0,"CSR Kalyan Nadhan","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Decora Interiors Pvt Ltd - U3",0,"Decora Interiors Pvt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Design Eight Pvt Ltd - U3",0,"Design Eight Pvt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"DEVULAPALLI SHRAVAN KUMAR - U3",0,"DEVULAPALLI SHRAVAN KUMAR","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Donkala Chenchu Narasimha Rao - U3",0,"Donkala Chenchu Narasimha Rao","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"ESCROW AC SAIPAVANI CONSTRUCTIONS - U3",0,"ESCROW AC SAIPAVANI CONSTRUCTIONS","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"ESHWAR JANIPALLY - U3",0,"ESHWAR JANIPALLY","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"G SANTHI SWAROO - U3",0,"G SANTHI SWAROO","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Gandepally Venkata Susheel Karthik - U3",0,"Gandepally Venkata Susheel Karthik","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"GOPIREDDY PARVATHI - U3",0,"GOPIREDDY PARVATHI","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Green Kingdom Botanical Gardens Pvt Ltd - U3",0,"Green Kingdom Botanical Gardens Pvt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"IJM  INDIA  INFRASTRUCTURE LIMITED - U3",0,"IJM  INDIA  INFRASTRUCTURE LIMITED","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Ilindra Work Space Pvt Ltd - U3",0,"Ilindra Work Space Pvt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Impero Group - U3",0,"Impero Group","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Indhira - U3",0,"Indhira","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Jagan Mohini Chadalawada - U3",0,"Jagan Mohini Chadalawada","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"JayabheriVijaya - U3",0,"JayabheriVijaya","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Lalith - U3",0,"Lalith","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"M.MADHAVI - U3",0,"M.MADHAVI","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mahidhara Projects Pvt.Ltd - U3",0,"Mahidhara Projects Pvt.Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Manikanta - U3",0,"Manikanta","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"MAYANK AGARWAL - U3",0,"MAYANK AGARWAL","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"MESPOS SET - U3",0,"MESPOS SET","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"METLA  MADHAVI - U3",0,"METLA  MADHAVI","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mohini - U3",0,"Mohini","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"MOOLA BALA DAST - U3",0,"MOOLA BALA DAST","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Ahmed - U3",0,"Mr Ahmed","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Ayush Jain - U3",0,"Mr Ayush Jain","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Chaitanya - U3",0,"Mr Chaitanya","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Gopi Reddy Madhava Reddy - U3",0,"Mr Gopi Reddy Madhava Reddy","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Kawaljeet Singh - U3",0,"Mr Kawaljeet Singh","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Nithin - U3",0,"Mr Nithin","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Rajashekar Reddy - U3",0,"Mr Rajashekar Reddy","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Rajeshwar Rao - U3",0,"Mr Rajeshwar Rao","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Ramireddy - U3",0,"Mr Ramireddy","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Ravi - U3",0,"Mr Ravi","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Santosh Sai Vedururu - U3",0,"Mr Santosh Sai Vedururu","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Sharma - U3",0,"Mr Sharma","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Swaroopa Rudraraju - U3",0,"Mr Swaroopa Rudraraju","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Uppu Venkata Krishna - U3",0,"Mr Uppu Venkata Krishna","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Vishnu - U3",0,"Mr Vishnu","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr VJ Ravindra Kumar - U3",0,"Mr VJ Ravindra Kumar","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"MR, RAMANA REDDY - U3",0,"MR, RAMANA REDDY","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr.Kishore - U3",0,"Mr.Kishore","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr.Pavan - U3",0,"Mr.Pavan","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mrs Tanya - U3",0,"Mrs Tanya","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Nalluri Venkata Seshaiah - U3",0,"Nalluri Venkata Seshaiah","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"NANDU - U3",0,"NANDU","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Neha Bhuwania - U3",0,"Neha Bhuwania","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"nehzzzz - U3",0,"nehzzzz","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Nirmanika Realty - U3",0,"Nirmanika Realty","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Novel Logitech Corporation Pvt Ltd - U3",0,"Novel Logitech Corporation Pvt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"OPEN EYEE ENTERTAINMENTS - U3",0,"OPEN EYEE ENTERTAINMENTS","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"P Nageswar Rao - U3",0,"P Nageswar Rao","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"P Shashikanth Reddy - U3",0,"P Shashikanth Reddy","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Padma Janipally - U3",0,"Padma Janipally","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"PALLAVI GURIJA - U3",0,"PALLAVI GURIJA","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"PAREDDY VENKATA REDDY - U3",0,"PAREDDY VENKATA REDDY","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Parijatha Pendyala - U3",0,"Parijatha Pendyala","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"PEDDIREDDY SRINIVAS - U3",0,"PEDDIREDDY SRINIVAS","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"PRAGNYA PARAMITA SWAIN - U3",0,"PRAGNYA PARAMITA SWAIN","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Raghavendra - U3",0,"Raghavendra","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"RAJ VARMA - U3",0,"RAJ VARMA","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Raja Gopal Reddy - U3",0,"Raja Gopal Reddy","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"REMITLY IN - U3",0,"REMITLY IN","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Sahithi Nanduri - U3",0,"Sahithi Nanduri","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"SAI KRISHNA KISHOURE PAVULURI - U3",0,"SAI KRISHNA KISHOURE PAVULURI","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Sai Pavani Constructions India Pvt Ltd-Mrs.Pragna - U3",0,"Sai Pavani Constructions India Pvt Ltd-Mrs.Pragna","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Santhosh Kumar - U3",0,"Santhosh Kumar","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Scientai Infocom India Pvt Ltd - U3",0,"Scientai Infocom India Pvt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Seating World - U3",0,"Seating World","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Sharat - U3",0,"Sharat","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"sharathkarthike - U3",0,"sharathkarthike","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"SHRASTA DECOR PVT LTD - U3",0,"SHRASTA DECOR PVT LTD","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Sita Ramakrishna Vemuri - U3",0,"Sita Ramakrishna Vemuri","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Snax Gaming - U3",0,"Snax Gaming","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"SRI LAKSHMI ELECTRICALS - U3",0,"SRI LAKSHMI ELECTRICALS","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Studio Elements Pvt Ltd - U3",0,"Studio Elements Pvt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Sunitha Reddy Tudi - U3",0,"Sunitha Reddy Tudi","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Surender - U3",0,"Surender","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Sweena Arora - U3",0,"Sweena Arora","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"TENET MEDCORP PRIVATE LIMITED - U3",0,"TENET MEDCORP PRIVATE LIMITED","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"UMMADISETTY SNEHALATHA REDDY - U3",0,"UMMADISETTY SNEHALATHA REDDY","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"USG Environmental Enterprises LLP - U3",0,"USG Environmental Enterprises LLP","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Vaishnavi - U3",0,"Vaishnavi","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"VANGAVARAGU VEN - U3",0,"VANGAVARAGU VEN","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Veera Reddy - U3",0,"Veera Reddy","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Vicky - U3",0,"Vicky","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"VIHARI AUTO PRIVATE LIMITED - U3",0,"VIHARI AUTO PRIVATE LIMITED","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Vineetha - U3",0,"Vineetha","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Vishwanadam - U3",0,"Vishwanadam","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"VIVEKKUMARRANA - U3",0,"VIVEKKUMARRANA","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Vrs Holistics - U3",0,"Vrs Holistics","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Yuvika Infra and  Trade India LLP - U3",0,"Yuvika Infra and  Trade India LLP","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"SWAROOP - U3",0,"SWAROOP","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr G. Mithun Reddy - U3",0,"Mr G. Mithun Reddy","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"GANGAPURAM KAVYA - U3",0,"GANGAPURAM KAVYA","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"MAHESH - U3",0,"MAHESH","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"AUROBINDO TATTVA TOWNSHIP DEVELOPERS LLP - U3",0,"AUROBINDO TATTVA TOWNSHIP DEVELOPERS LLP","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Vamsi Krishna Gogulamudi - U3",0,"Vamsi Krishna Gogulamudi","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"RAJ VARUN VEMULAPALLY - U3",0,"RAJ VARUN VEMULAPALLY","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"MR.NAVEEN - U3",0,"MR.NAVEEN","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Subramanyeswara Rao - U3",0,"Mr Subramanyeswara Rao","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mrs . Divya - U3",0,"Mrs . Divya","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Aditya Beverly Hills - U3",0,"Aditya Beverly Hills","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Amit-Rajpuspha - U3",0,"Amit-Rajpuspha","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Ayushi Joshi - U3",0,"Ayushi Joshi","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"A&Z - U3",0,"A&Z","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"B USHA KIRAN - U3",0,"B USHA KIRAN","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Chandra Sehkar Reddy - U3",0,"Chandra Sehkar Reddy","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"DEC INFRASTRUCTURE AND PROJECT - U3",0,"DEC INFRASTRUCTURE AND PROJECT","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"GINUGU ANIRUDH REDDY - U3",0,"GINUGU ANIRUDH REDDY","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"GVN CHAITANYA - U3",0,"GVN CHAITANYA","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"GZL Networks PVt Ltd - U3",0,"GZL Networks PVt Ltd","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Harikasneni - U3",0,"Harikasneni","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"HAR KAUR RAINU - U3",0,"HAR KAUR RAINU","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Amit - U3",0,"Mr Amit","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Muppa Sandeep - U3",0,"Mr Muppa Sandeep","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Panganamamula V Adityaram - U3",0,"Mr Panganamamula V Adityaram","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr  PRABHA - U3",0,"Mr  PRABHA","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr.Ramakanth - U3",0,"Mr.Ramakanth","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Mr Sreejith Sreedhar Kadavil - U3",0,"Mr Sreejith Sreedhar Kadavil","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"MUSALIGARI JAYASREE - U3",0,"MUSALIGARI JAYASREE","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Nanisanthosh - U3",0,"Nanisanthosh","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"parjun - U3",0,"parjun","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Rajat Mittal - U3",0,"Rajat Mittal","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Rajesh Jasvantrai Ajmera - U3",0,"Rajesh Jasvantrai Ajmera","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"RISHA ELECTRIC - U3",0,"RISHA ELECTRIC","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"SANDEEP VARDHAN MUPP - U3",0,"SANDEEP VARDHAN MUPP","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Shraddha Potduk - U3",0,"Shraddha Potduk","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Shree Dhani Infra Services - U3",0,"Shree Dhani Infra Services","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"SRINIVASULU NAR - U3",0,"SRINIVASULU NAR","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Subbuneni - U3",0,"Subbuneni","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"TEJ TARUN VEMULAPALLI - U3",0,"TEJ TARUN VEMULAPALLI","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"TUPALLE SHARMISHTA REDDY - U3",0,"TUPALLE SHARMISHTA REDDY","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Unique Core Healthcare - U3",0,"Unique Core Healthcare","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Vijaya Estates - U3",0,"Vijaya Estates","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"VIJAYALAKSHMI RAVINDRANATH - U3",0,"VIJAYALAKSHMI RAVINDRANATH","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"VIVA GRANITES - U3",0,"VIVA GRANITES","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"VR Associates - U3",0,"VR Associates","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - Domestic - U3","Receivable",0.0,"No","","Sundry Debtors - Domestic - U3",0
+"Sundry Debtors Branches - U3",0,"Sundry Debtors Branches","",1,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - U3","",0.0,"No","","Sundry Debtors - U3",0
+"Avani Granite & Marbles - Memphis - U3",0,"Avani Granite & Marbles - Memphis","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors Branches - U3","Receivable",0.0,"No","","Sundry Debtors Branches - U3",0
+"Varun Killaru - U3",0,"Varun Killaru","",0,"Unit-3","Asset","Balance Sheet","INR","Sundry Debtors - U3","Receivable",0.0,"No","","Sundry Debtors - U3",0
+"Salary Advance - U3",0,"Salary Advance","",1,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","",0.0,"No","","Current Assets - U3",0
+"Staff - Shubham - U3",0,"Staff - Shubham","",0,"Unit-3","Asset","Balance Sheet","INR","Salary Advance - U3","",0.0,"No","","Salary Advance - U3",0
+"Filmnagar Building - U3",0,"Filmnagar Building","",0,"Unit-3","Asset","Balance Sheet","INR","Current Assets - U3","",0.0,"No","","Current Assets - U3",0
+"Fixed Assets - U3",0,"Fixed Assets","",1,"Unit-3","Asset","Balance Sheet","INR","Application of Funds (Assets) - U3","",0.0,"No","","",0
+"Accumulated Depreciations - U3",0,"Accumulated Depreciations","",0,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","Accumulated Depreciation",0.0,"No","","",0
+"Capital Equipments - U3",0,"Capital Equipments","",0,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","Fixed Asset",0.0,"No","","",0
+"Electronic Equipments - U3",0,"Electronic Equipments","",0,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","Fixed Asset",0.0,"No","","",0
+"Furnitures and Fixtures - U3",0,"Furnitures and Fixtures","",0,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","Fixed Asset",0.0,"No","","",0
+"Office Equipments - U3",0,"Office Equipments","",0,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","Fixed Asset",0.0,"No","","",0
+"Plants and Machineries - U3",0,"Plants and Machineries","",0,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","Fixed Asset",0.0,"No","","",0
+"Plant & Machinery - Imported - U3",0,"Plant & Machinery - Imported","",1,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","",0.0,"No","","Fixed Assets - U3",0
+"Machinery  - Soft Closing Concealed - U3",0,"Machinery  - Soft Closing Concealed","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery - Imported - U3","",0.0,"No","","Plant & Machinery - Imported - U3",0
+"Machinery Nano Eximer Paint Equipment - U3",0,"Machinery Nano Eximer Paint Equipment","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery - Imported - U3","",0.0,"No","","Plant & Machinery - Imported - U3",0
+"Purete Roller Coating Line - U3",0,"Purete Roller Coating Line","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery - Imported - U3","",0.0,"No","","Plant & Machinery - Imported - U3",0
+"Spray Paint Lines -Rich Fruit Tech - U3",0,"Spray Paint Lines -Rich Fruit Tech","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery - Imported - U3","",0.0,"No","","Plant & Machinery - Imported - U3",0
+"Transport Charges - Machinery - U3",0,"Transport Charges - Machinery","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery - Imported - U3","",0.0,"No","","Plant & Machinery - Imported - U3",0
+"Plant & Machinery Domestic - U3",0,"Plant & Machinery Domestic","",1,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","",0.0,"No","","Fixed Assets - U3",0
+"Computers - U3",0,"Computers","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Felder Wood Working Machine -3 - U3",0,"Felder Wood Working Machine -3","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Felder Wood Working Machine-1 - U3",0,"Felder Wood Working Machine-1","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Felder Wood Working Machine-2 - U3",0,"Felder Wood Working Machine-2","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Homag IX Interface Cutting Optimizer Machiner - U3",0,"Homag IX Interface Cutting Optimizer Machiner","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Hotpress Machine -Aries Tanks&Vessels - U3",0,"Hotpress Machine -Aries Tanks&Vessels","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery  - CENTATEQ P-100/NMC112 C - U3",0,"Machinery  - CENTATEQ P-100/NMC112 C","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery  - EDGETEQ T-200/NKD720 - U3",0,"Machinery  - EDGETEQ T-200/NKD720","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery  - Felding machine drilling - U3",0,"Machinery  - Felding machine drilling","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery  - HPP180/32/32 - U3",0,"Machinery  - HPP180/32/32","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery Dovetail Machine - U3",0,"Machinery Dovetail Machine","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery Edge Sander Machine - U3",0,"Machinery Edge Sander Machine","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery Fork Lift Truck - U3",0,"Machinery Fork Lift Truck","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery Furniture - U3",0,"Machinery Furniture","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery- Dust Collector Pollution Control Equip - U3",0,"Machinery- Dust Collector Pollution Control Equip","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery-TEQ S-300 (KDF 440 C) Edgebanding Machine - U3",0,"Machinery-TEQ S-300 (KDF 440 C) Edgebanding Machine","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery-Voltage Stabilizer-25KVA3Ph - U3",0,"Machinery-Voltage Stabilizer-25KVA3Ph","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Pallet Wrapping Machine - U3",0,"Pallet Wrapping Machine","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Sanding Machine Levigo - U3",0,"Sanding Machine Levigo","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Stabilizer for Homag Machines - U3",0,"Stabilizer for Homag Machines","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Tenon & Mortise Machines - U3",0,"Tenon & Mortise Machines","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"TS 07 UM 6661- Ashok Leyland - DOST+ - U3",0,"TS 07 UM 6661- Ashok Leyland - DOST+","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Machinery - Compressor and Stabilizer - U3",0,"Machinery - Compressor and Stabilizer","",0,"Unit-3","Asset","Balance Sheet","INR","Plant & Machinery Domestic - U3","",0.0,"No","","Plant & Machinery Domestic - U3",0
+"Land - U3",0,"Land","",0,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","",0.0,"No","","Fixed Assets - U3",0
+"Â Work in Progress Civil-DASOS - U3",0,"Â Work in Progress Civil-DASOS","",0,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","",0.0,"No","","Fixed Assets - U3",0
+"Buildings - U3",0,"Buildings","",1,"Unit-3","Asset","Balance Sheet","INR","Fixed Assets - U3","Fixed Asset",0.0,"No","","Fixed Assets - U3",0
+"Buildings & Internal Roads - U3",0,"Buildings & Internal Roads","",0,"Unit-3","Asset","Balance Sheet","INR","Buildings - U3","",0.0,"No","","Buildings - U3",0
+"PEB Shed and Civil Works - U3",0,"PEB Shed and Civil Works","",0,"Unit-3","Asset","Balance Sheet","INR","Buildings - U3","",0.0,"No","","Buildings - U3",0
+"Investments - U3",0,"Investments","",1,"Unit-3","Asset","Balance Sheet","INR","Application of Funds (Assets) - U3","",0.0,"No","","",0
+"Temporary Accounts - U3",0,"Temporary Accounts","",1,"Unit-3","Asset","Balance Sheet","INR","Application of Funds (Assets) - U3","",0.0,"No","","",0
+"Temporary Opening - U3",0,"Temporary Opening","",0,"Unit-3","Asset","Balance Sheet","INR","Temporary Accounts - U3","Temporary",0.0,"No","","",0
+"Expenses - U3",0,"Expenses","",1,"Unit-3","Expense","Profit and Loss","INR","","",0.0,"No","","",0
+"Direct Expenses - U3",0,"Direct Expenses","",1,"Unit-3","Expense","Profit and Loss","INR","Expenses - U3","",0.0,"No","","",0
+"Stock Expenses - U3",0,"Stock Expenses","",1,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","",0
+"Cost of Goods Sold - U3",0,"Cost of Goods Sold","",0,"Unit-3","Expense","Profit and Loss","INR","Stock Expenses - U3","Cost of Goods Sold",0.0,"No","","",0
+"Expenses Included In Valuation - U3",0,"Expenses Included In Valuation","",0,"Unit-3","Expense","Profit and Loss","INR","Stock Expenses - U3","Expenses Included In Valuation",0.0,"No","","",0
+"Stock Adjustment - U3",0,"Stock Adjustment","",0,"Unit-3","Expense","Profit and Loss","INR","Stock Expenses - U3","Stock Adjustment",0.0,"No","","",0
+"Customs Duty Expense - U3",0,"Customs Duty Expense","",0,"Unit-3","Expense","Profit and Loss","INR","Stock Expenses - U3","Tax",0.0,"No","","Stock Expenses - U3",0
+"Administrative & Other Expenses - U3",0,"Administrative & Other Expenses","",1,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Business Promotion Expenses - U3",0,"Business Promotion Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Computers & Printers Maintenance - U3",0,"Computers & Printers Maintenance","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Differed Revenue Expenses - U3",0,"Differed Revenue Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Digital Marketing Expenses - U3",0,"Digital Marketing Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Domestic Exhibition Expenses - U3",0,"Domestic Exhibition Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Duties & Taxes - U3",0,"Duties & Taxes","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Factory Maintenance - U3",0,"Factory Maintenance","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Fumigation Charges - U3",0,"Fumigation Charges","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Internet & Telephone Expneses - U3",0,"Internet & Telephone Expneses","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Office  Maintenance - U3",0,"Office  Maintenance","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Prepaid Expenses - U3",0,"Prepaid Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Rental Expenses - U3",0,"Rental Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Discount - U3",0,"Discount","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Interest & Bank Charges - U3",0,"Interest & Bank Charges","",0,"Unit-3","Expense","Profit and Loss","INR","Administrative & Other Expenses - U3","",0.0,"No","","Administrative & Other Expenses - U3",0
+"Ocean Freight & FOB Charges - U3",0,"Ocean Freight & FOB Charges","",1,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"FOB Charges - Imports - U3",0,"FOB Charges - Imports","",0,"Unit-3","Expense","Profit and Loss","INR","Ocean Freight & FOB Charges - U3","",0.0,"No","","Ocean Freight & FOB Charges - U3",0
+"Fob Charges -Stores & Spares -Imported - U3",0,"Fob Charges -Stores & Spares -Imported","",0,"Unit-3","Expense","Profit and Loss","INR","Ocean Freight & FOB Charges - U3","",0.0,"No","","Ocean Freight & FOB Charges - U3",0
+"FOB Charges -  Imports  Machinery - U3",0,"FOB Charges -  Imports  Machinery","",0,"Unit-3","Expense","Profit and Loss","INR","Ocean Freight & FOB Charges - U3","",0.0,"No","","Ocean Freight & FOB Charges - U3",0
+"Office Maintenance and Other Charges - U3",0,"Office Maintenance and Other Charges","",1,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Security Charges - U3",0,"Security Charges","",0,"Unit-3","Expense","Profit and Loss","INR","Office Maintenance and Other Charges - U3","",0.0,"No","","Office Maintenance and Other Charges - U3",0
+"Vehicle Maintenance - U3",0,"Vehicle Maintenance","",0,"Unit-3","Expense","Profit and Loss","INR","Office Maintenance and Other Charges - U3","",0.0,"No","","Office Maintenance and Other Charges - U3",0
+"Rent - U3",0,"Rent","",1,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Rent HO - DASOS - U3",0,"Rent HO - DASOS","",0,"Unit-3","Expense","Profit and Loss","INR","Rent - U3","",0.0,"No","","Rent - U3",0
+"Salaries,Wages and Bonus - U3",0,"Salaries,Wages and Bonus","",1,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Salaries - U3",0,"Salaries","",0,"Unit-3","Expense","Profit and Loss","INR","Salaries,Wages and Bonus - U3","",0.0,"No","","Salaries,Wages and Bonus - U3",0
+"Wages - U3",0,"Wages","",0,"Unit-3","Expense","Profit and Loss","INR","Salaries,Wages and Bonus - U3","",0.0,"No","","Salaries,Wages and Bonus - U3",0
+"Staff Welfare Expenses - U3",0,"Staff Welfare Expenses","",1,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Staff Welfare - U3",0,"Staff Welfare","",0,"Unit-3","Expense","Profit and Loss","INR","Staff Welfare Expenses - U3","",0.0,"No","","Staff Welfare Expenses - U3",0
+"Travelling Expenses - U3",0,"Travelling Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Staff Welfare Expenses - U3","",0.0,"No","","Staff Welfare Expenses - U3",0
+"Transport Charges - U3",0,"Transport Charges","",1,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Transport Charges - Import Cntrs - U3",0,"Transport Charges - Import Cntrs","",0,"Unit-3","Expense","Profit and Loss","INR","Transport Charges - U3","",0.0,"No","","Transport Charges - U3",0
+"Transport Charges - Others - U3",0,"Transport Charges - Others","",0,"Unit-3","Expense","Profit and Loss","INR","Transport Charges - U3","",0.0,"No","","Transport Charges - U3",0
+"Electricity Charges - U3",0,"Electricity Charges","",0,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Cultivation and Civilization - U3",0,"Cultivation and Civilization","",0,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Forex Gain / Loss - U3",0,"Forex Gain / Loss","",0,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Pooja Expenses - U3",0,"Pooja Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Repairs and Maintaince - U3",0,"Repairs and Maintaince","",0,"Unit-3","Expense","Profit and Loss","INR","Direct Expenses - U3","",0.0,"No","","Direct Expenses - U3",0
+"Indirect Expenses - U3",0,"Indirect Expenses","",1,"Unit-3","Expense","Profit and Loss","INR","Expenses - U3","",0.0,"No","","",0
+"Administrative Expenses - U3",0,"Administrative Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Commission on Sales - U3",0,"Commission on Sales","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Depreciation - U3",0,"Depreciation","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","Depreciation",0.0,"No","","",0
+"Entertainment Expenses - U3",0,"Entertainment Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Exchange Gain/Loss - U3",0,"Exchange Gain/Loss","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Freight and Forwarding Charges - U3",0,"Freight and Forwarding Charges","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","Chargeable",0.0,"No","","",0
+"Gain/Loss on Asset Disposal - U3",0,"Gain/Loss on Asset Disposal","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Impairment - U3",0,"Impairment","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Legal Expenses - U3",0,"Legal Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Marketing Expenses - U3",0,"Marketing Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Miscellaneous Expenses - U3",0,"Miscellaneous Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Office Maintenance Expenses - U3",0,"Office Maintenance Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Office Rent - U3",0,"Office Rent","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Postal Expenses - U3",0,"Postal Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Print and Stationery - U3",0,"Print and Stationery","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Rounded Off - U3",0,"Rounded Off","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","Round Off",0.0,"No","","",0
+"Salary - U3",0,"Salary","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Sales Expenses - U3",0,"Sales Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Telephone Expenses - U3",0,"Telephone Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Travel Expenses - U3",0,"Travel Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Utility Expenses - U3",0,"Utility Expenses","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"Write Off - U3",0,"Write Off","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","",0
+"GST Expense - U3",0,"GST Expense","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","Tax",0.0,"No","","Indirect Expenses - U3",0
+"Income Tax - U3",0,"Income Tax","",1,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","Indirect Expenses - U3",0
+"Income Tax for the Year - U3",0,"Income Tax for the Year","",0,"Unit-3","Expense","Profit and Loss","INR","Income Tax - U3","",0.0,"No","","Income Tax - U3",0
+"TCS Receivable Account - 206CH - U3",0,"TCS Receivable Account - 206CH","",0,"Unit-3","Expense","Profit and Loss","INR","Income Tax - U3","",0.0,"No","","Income Tax - U3",0
+"TCS Receivable Account - 206CL - U3",0,"TCS Receivable Account - 206CL","",0,"Unit-3","Expense","Profit and Loss","INR","Income Tax - U3","",0.0,"No","","Income Tax - U3",0
+"TCS Receivable Account - 206CR - U3",0,"TCS Receivable Account - 206CR","",0,"Unit-3","Expense","Profit and Loss","INR","Income Tax - U3","",0.0,"No","","Income Tax - U3",0
+"TDS Receivable Account -  194C - U3",0,"TDS Receivable Account -  194C","",0,"Unit-3","Expense","Profit and Loss","INR","Income Tax - U3","",0.0,"No","","Income Tax - U3",0
+"TDS Receivable Account -  194Q - U3",0,"TDS Receivable Account -  194Q","",0,"Unit-3","Expense","Profit and Loss","INR","Income Tax - U3","",0.0,"No","","Income Tax - U3",0
+"Z Mani - U3",0,"Z Mani","",0,"Unit-3","Expense","Profit and Loss","INR","Indirect Expenses - U3","",0.0,"No","","Indirect Expenses - U3",0
+"Purchase Accounts - U3",0,"Purchase Accounts","",1,"Unit-3","Expense","Profit and Loss","INR","Expenses - U3","",0.0,"No","","Expenses - U3",0
+"Purchases Consumables - U3",0,"Purchases Consumables","",1,"Unit-3","Expense","Profit and Loss","INR","Purchase Accounts - U3","",0.0,"No","","Purchase Accounts - U3",0
+"Consumble -  Diesil - U3",0,"Consumble -  Diesil","",0,"Unit-3","Expense","Profit and Loss","INR","Purchases Consumables - U3","",0.0,"No","","Purchases Consumables - U3",0
+"Domestic - Kraft Papers - U3",0,"Domestic - Kraft Papers","",0,"Unit-3","Expense","Profit and Loss","INR","Purchases Consumables - U3","",0.0,"No","","Purchases Consumables - U3",0
+"Domestic - Packing Materials - U3",0,"Domestic - Packing Materials","",0,"Unit-3","Expense","Profit and Loss","INR","Purchases Consumables - U3","",0.0,"No","","Purchases Consumables - U3",0
+"Stores & Spares Domestic - U3",0,"Stores & Spares Domestic","",1,"Unit-3","Expense","Profit and Loss","INR","Purchase Accounts - U3","",0.0,"No","","Purchase Accounts - U3",0
+"125KVA 3 Phase Generator - U3",0,"125KVA 3 Phase Generator","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Domestic - U3","",0.0,"No","","Stores & Spares Domestic - U3",0
+"Domestic - Cutting & Polishing Tools - U3",0,"Domestic - Cutting & Polishing Tools","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Domestic - U3","",0.0,"No","","Stores & Spares Domestic - U3",0
+"Domestic- Bearings - U3",0,"Domestic- Bearings","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Domestic - U3","",0.0,"No","","Stores & Spares Domestic - U3",0
+"Purchases - Stores & Spares - U3",0,"Purchases - Stores & Spares","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Domestic - U3","",0.0,"No","","Stores & Spares Domestic - U3",0
+"Purchases - Stores & Spares Domestic - U3",0,"Purchases - Stores & Spares Domestic","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Domestic - U3","",0.0,"No","","Stores & Spares Domestic - U3",0
+"Purchases -Rawmaterial Consumables - U3",0,"Purchases -Rawmaterial Consumables","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Domestic - U3","",0.0,"No","","Stores & Spares Domestic - U3",0
+"Wood - Doors & Window - U3",0,"Wood - Doors & Window","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Domestic - U3","",0.0,"No","","Stores & Spares Domestic - U3",0
+"Stores & Spares Imported - U3",0,"Stores & Spares Imported","",1,"Unit-3","Expense","Profit and Loss","INR","Purchase Accounts - U3","",0.0,"No","","Purchase Accounts - U3",0
+"25KVA 3PH Stabilizer - U3",0,"25KVA 3PH Stabilizer","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Imported - U3","",0.0,"No","","Stores & Spares Imported - U3",0
+"Import Machinery Wooden Cabinets - U3",0,"Import Machinery Wooden Cabinets","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Imported - U3","",0.0,"No","","Stores & Spares Imported - U3",0
+"Imports - Stores & Spares - U3",0,"Imports - Stores & Spares","",0,"Unit-3","Expense","Profit and Loss","INR","Stores & Spares Imported - U3","",0.0,"No","","Stores & Spares Imported - U3",0
+"23.Stores & Spares Domestic Interior - U3",0,"23.Stores & Spares Domestic Interior","",1,"Unit-3","Expense","Profit and Loss","INR","Purchase Accounts - U3","",0.0,"No","","Purchase Accounts - U3",0
+"Purchases - Stores & Spares Interior - U3",0,"Purchases - Stores & Spares Interior","",0,"Unit-3","Expense","Profit and Loss","INR","23.Stores & Spares Domestic Interior - U3","",0.0,"No","","23.Stores & Spares Domestic Interior - U3",0
+"23.Stores & Spares Imported Interior - U3",0,"23.Stores & Spares Imported Interior","",1,"Unit-3","Expense","Profit and Loss","INR","Purchase Accounts - U3","",0.0,"No","","Purchase Accounts - U3",0
+"25.Purchases Consumables Interior - U3",0,"25.Purchases Consumables Interior","",1,"Unit-3","Expense","Profit and Loss","INR","Purchase Accounts - U3","",0.0,"No","","Purchase Accounts - U3",0
+"Purchases -Rawmaterial Consumables Interior - U3",0,"Purchases -Rawmaterial Consumables Interior","",0,"Unit-3","Expense","Profit and Loss","INR","25.Purchases Consumables Interior - U3","",0.0,"No","","25.Purchases Consumables Interior - U3",0
+"Conveyance Account - U3",0,"Conveyance Account","",0,"Unit-3","Expense","Profit and Loss","INR","Expenses - U3","",0.0,"No","","Expenses - U3",0
+"Income - U3",0,"Income","",1,"Unit-3","Income","Profit and Loss","INR","","",0.0,"No","","",0
+"Direct Income - U3",0,"Direct Income","",1,"Unit-3","Income","Profit and Loss","INR","Income - U3","Income Account",0.0,"No","","",0
+"Sales - U3",0,"Sales","",0,"Unit-3","Income","Profit and Loss","INR","Direct Income - U3","Income Account",0.0,"No","","",0
+"Service - U3",0,"Service","",0,"Unit-3","Income","Profit and Loss","INR","Direct Income - U3","Income Account",0.0,"No","","",0
+"Sales Accounts - U3",0,"Sales Accounts","",1,"Unit-3","Income","Profit and Loss","INR","Direct Income - U3","",0.0,"No","","Direct Income - U3",0
+"21.Interior Sales - U3",0,"21.Interior Sales","",1,"Unit-3","Income","Profit and Loss","INR","Sales Accounts - U3","",0.0,"No","","Sales Accounts - U3",0
+"Sales Interior  Domestic - U3",0,"Sales Interior  Domestic","",0,"Unit-3","Income","Profit and Loss","INR","21.Interior Sales - U3","",0.0,"No","","21.Interior Sales - U3",0
+"Habitats Sales - U3",0,"Habitats Sales","",0,"Unit-3","Income","Profit and Loss","INR","Sales Accounts - U3","",0.0,"No","","Sales Accounts - U3",0
+"Sales Cabinets Domestic - U3",0,"Sales Cabinets Domestic","",0,"Unit-3","Income","Profit and Loss","INR","Sales Accounts - U3","",0.0,"No","","Sales Accounts - U3",0
+"Sales - Cabinet Units - Exports - U3",0,"Sales - Cabinet Units - Exports","",0,"Unit-3","Income","Profit and Loss","INR","Sales Accounts - U3","",0.0,"No","","Sales Accounts - U3",0
+"Foreign Exchange Fluctuation - U3",0,"Foreign Exchange Fluctuation","",0,"Unit-3","Income","Profit and Loss","INR","Sales Accounts - U3","",0.0,"No","","Sales Accounts - U3",0
+"Indirect Income - U3",0,"Indirect Income","",1,"Unit-3","Income","Profit and Loss","INR","Income - U3","Income Account",0.0,"No","","",0
+"21.Other Income - U3",0,"21.Other Income","",1,"Unit-3","Income","Profit and Loss","INR","Indirect Income - U3","",0.0,"No","","Indirect Income - U3",0
+"GMANOJK - U3",0,"GMANOJK","",0,"Unit-3","Income","Profit and Loss","INR","21.Other Income - U3","",0.0,"No","","21.Other Income - U3",0
+"Source of Funds (Liabilities) - U3",0,"Source of Funds (Liabilities)","",1,"Unit-3","Liability","Balance Sheet","INR","","",0.0,"No","","",0
+"Capital Account - U3",0,"Capital Account","",1,"Unit-3","Liability","Balance Sheet","INR","Source of Funds (Liabilities) - U3","",0.0,"No","","",0
+"Revaluation Surplus - U3",0,"Revaluation Surplus","",0,"Unit-3","Liability","Balance Sheet","INR","Capital Account - U3","",0.0,"No","","",0
+"Shareholders Funds - U3",0,"Shareholders Funds","",0,"Unit-3","Liability","Balance Sheet","INR","Capital Account - U3","",0.0,"No","","",0
+"Reserves and Surplus - U3",0,"Reserves and Surplus","",1,"Unit-3","Liability","Balance Sheet","INR","Capital Account - U3","Liability",0.0,"No","","Capital Account - U3",0
+"Profit & Loss A/c - U3",0,"Profit & Loss A/c","",0,"Unit-3","Liability","Balance Sheet","INR","Reserves and Surplus - U3","",0.0,"No","","Reserves and Surplus - U3",0
+"Current Liabilities - U3",0,"Current Liabilities","",1,"Unit-3","Liability","Balance Sheet","INR","Source of Funds (Liabilities) - U3","",0.0,"No","","",0
+"Accounts Payable - U3",0,"Accounts Payable","",1,"Unit-3","Liability","Balance Sheet","INR","Current Liabilities - U3","",0.0,"No","","",0
+"Creditors - U3",0,"Creditors","",0,"Unit-3","Liability","Balance Sheet","INR","Accounts Payable - U3","Payable",0.0,"No","","",0
+"Payroll Payable - U3",0,"Payroll Payable","",0,"Unit-3","Liability","Balance Sheet","INR","Accounts Payable - U3","",0.0,"No","","",0
+"Sundry Creditors - U3",0,"Sundry Creditors","",1,"Unit-3","Liability","Balance Sheet","INR","Accounts Payable - U3","",0.0,"No","","Accounts Payable - U3",0
+"Sundry Creditors - FOB Chages - U3",0,"Sundry Creditors - FOB Chages","",1,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","",0.0,"No","","Sundry Creditors - U3",0
+"Aadhya Logistics - U3",0,"Aadhya Logistics","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - FOB Chages - U3","Payable",0.0,"No","","Sundry Creditors - FOB Chages - U3",0
+"Balmer Lawrie & Co. Ltd - U3",0,"Balmer Lawrie & Co. Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - FOB Chages - U3","Payable",0.0,"No","","Sundry Creditors - FOB Chages - U3",0
+"Dahnay Logistics Pvt Ltd - HYD - U3",0,"Dahnay Logistics Pvt Ltd - HYD","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - FOB Chages - U3","Payable",0.0,"No","","Sundry Creditors - FOB Chages - U3",0
+"Globeline Prime Logistics Pvt Ltd - U3",0,"Globeline Prime Logistics Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - FOB Chages - U3","Payable",0.0,"No","","Sundry Creditors - FOB Chages - U3",0
+"Glottis Pvt Ltd - U3",0,"Glottis Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - FOB Chages - U3","Payable",0.0,"No","","Sundry Creditors - FOB Chages - U3",0
+"Pest Holic Fumigation Services - U3",0,"Pest Holic Fumigation Services","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - FOB Chages - U3","Payable",0.0,"No","","Sundry Creditors - FOB Chages - U3",0
+"PSAFL Speedmark Forwarding Pvt Ltd - U3",0,"PSAFL Speedmark Forwarding Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - FOB Chages - U3","Payable",0.0,"No","","Sundry Creditors - FOB Chages - U3",0
+"S.U.S Transport - U3",0,"S.U.S Transport","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - FOB Chages - U3","Payable",0.0,"No","","Sundry Creditors - FOB Chages - U3",0
+"Sundry Creditors - Import Machinery - U3",0,"Sundry Creditors - Import Machinery","",1,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","",0.0,"No","","Sundry Creditors - U3",0
+"GuangDong Richfruites Coating Technology Co.Ltd - U3",0,"GuangDong Richfruites Coating Technology Co.Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Import Machinery - U3","Payable",0.0,"No","","Sundry Creditors - Import Machinery - U3",0
+"Guangzhou Aimboom Hardware Co.Ltd - U3",0,"Guangzhou Aimboom Hardware Co.Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Import Machinery - U3","Payable",0.0,"No","","Sundry Creditors - Import Machinery - U3",0
+"Sundry Creditors - Imports - U3",0,"Sundry Creditors - Imports","",1,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","",0.0,"No","","Sundry Creditors - U3",0
+"Foshan Shunde Purete Mechanical Co., Ltd - U3",0,"Foshan Shunde Purete Mechanical Co., Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Imports - U3","Payable",0.0,"No","","Sundry Creditors - Imports - U3",0
+"Linyi Gaotong Import & Export Co.Ltd. - U3",0,"Linyi Gaotong Import & Export Co.Ltd.","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Imports - U3","Payable",0.0,"No","","Sundry Creditors - Imports - U3",0
+"Shandong Aweita Import & Export Co., Ltd - U3",0,"Shandong Aweita Import & Export Co., Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Imports - U3","Payable",0.0,"No","","Sundry Creditors - Imports - U3",0
+"Sundry Creditors - Others - U3",0,"Sundry Creditors - Others","",1,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","",0.0,"No","","Sundry Creditors - U3",0
+"A Ramalakshmi - U3",0,"A Ramalakshmi","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"A2z Ghlass Work - U3",0,"A2z Ghlass Work","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Aakar Granites - U3",0,"Aakar Granites","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Accutec Tooling System - U3",0,"Accutec Tooling System","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Anoopam Power Tools Pvt Ltd - U3",0,"Anoopam Power Tools Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Artwear Designs - U3",0,"Artwear Designs","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Asian Pre - Lam Industries Pvt Ltd - U3",0,"Asian Pre - Lam Industries Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"B2C Advertisers - U3",0,"B2C Advertisers","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Badugu Raja Sekhar - U3",0,"Badugu Raja Sekhar","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Balajee Ply Marketing Pvt Ltd - U3",0,"Balajee Ply Marketing Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Balaji Batteries - U3",0,"Balaji Batteries","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Balaji Electrical Services - U3",0,"Balaji Electrical Services","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"BASIK MARKETING PVT LTD - U3",0,"BASIK MARKETING PVT LTD","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Beforest Lifestyle Solutions Pvt Ltd - U3",0,"Beforest Lifestyle Solutions Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Burhani Hardware & Engg Stores - U3",0,"Burhani Hardware & Engg Stores","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Chintalapoori Nagamuni - U3",0,"Chintalapoori Nagamuni","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Coind Anti Pollution Systems Pvt Ltd - U3",0,"Coind Anti Pollution Systems Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Comtech Systems Pvt Ltd - U3",0,"Comtech Systems Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Deaf Enabled Foundation - U3",0,"Deaf Enabled Foundation","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Decora Kitchen Interiors Pvt Ltd - U3",0,"Decora Kitchen Interiors Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Dezine World - U3",0,"Dezine World","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Dipesh Kumar - U3",0,"Dipesh Kumar","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Doshi Brothers - U3",0,"Doshi Brothers","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Dramatist Anonymous - U3",0,"Dramatist Anonymous","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Ecogen Generators India Pvt Ltd - U3",0,"Ecogen Generators India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Electrical Lines - U3",0,"Electrical Lines","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Elite Space - U3",0,"Elite Space","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Empa Solutions - U3",0,"Empa Solutions","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Entisi Chocolatier - U3",0,"Entisi Chocolatier","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Exiam Fasteners - U3",0,"Exiam Fasteners","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Felder Woodworking Machines Pvt Ltd - U3",0,"Felder Woodworking Machines Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Filtro Tech in - U3",0,"Filtro Tech in","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Freeze Air Marketing - U3",0,"Freeze Air Marketing","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"GALLECA INTERIOR PROJECTS - U3",0,"GALLECA INTERIOR PROJECTS","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Gautam Agencies - U3",0,"Gautam Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Gurukal Logistics - U3",0,"Gurukal Logistics","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"GVK Associates - U3",0,"GVK Associates","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Hettich India Pvt Ltd - U3",0,"Hettich India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Highlight Commercial Services - U3",0,"Highlight Commercial Services","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"HP LOgistics - U3",0,"HP LOgistics","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"ICICI Credit Card - U3",0,"ICICI Credit Card","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"IIID Hyderabad - U3",0,"IIID Hyderabad","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Infurnia Technologies Pvt Ltd - U3",0,"Infurnia Technologies Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Institute of Indian Interior Designers - U3",0,"Institute of Indian Interior Designers","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Integrated Engineers - U3",0,"Integrated Engineers","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Jill Enterprises - U3",0,"Jill Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"JJ Hardware Collections - U3",0,"JJ Hardware Collections","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Kalyan Babu kunap - U3",0,"Kalyan Babu kunap","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Kanakam Filling Station - U3",0,"Kanakam Filling Station","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Keshav Laminates & Co - U3",0,"Keshav Laminates & Co","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Kolguri Kumar - U3",0,"Kolguri Kumar","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Konnections Imag - U3",0,"Konnections Imag","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Krypmark Digital Agency Llp - U3",0,"Krypmark Digital Agency Llp","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"KSN Fabricators - U3",0,"KSN Fabricators","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Laxmi Electricals - U3",0,"Laxmi Electricals","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Lotus Marketing - U3",0,"Lotus Marketing","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"M  Anil Kumar - U3",0,"M  Anil Kumar","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Madhapur Steel Agencies - U3",0,"Madhapur Steel Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Maha Enterprises - U3",0,"Maha Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Mahaveer Bath Solutions, - U3",0,"Mahaveer Bath Solutions,","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Maruti Architectural Products Pvt Ltd - U3",0,"Maruti Architectural Products Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Metal House - U3",0,"Metal House","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Mobhi Lights - U3",0,"Mobhi Lights","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Modern Networks - U3",0,"Modern Networks","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"OM Marble Traders Pvt Ltd - U3",0,"OM Marble Traders Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Optimal Media Solutions - U3",0,"Optimal Media Solutions","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"P Srinivas - U3",0,"P Srinivas","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"P.B.Shah & Co (Hyd) - U3",0,"P.B.Shah & Co (Hyd)","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Pad Integrated Marketing & Communications Pvt Ltd - U3",0,"Pad Integrated Marketing & Communications Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Palladium Corporation - U3",0,"Palladium Corporation","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Panchshil Hardware Llp - U3",0,"Panchshil Hardware Llp","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Parekh Agencies - U3",0,"Parekh Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"POOMAALE ESTATE LLP - U3",0,"POOMAALE ESTATE LLP","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Poorna Rakshita Securities - U3",0,"Poorna Rakshita Securities","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Praveen Industries - U3",0,"Praveen Industries","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"PRR Infra - U3",0,"PRR Infra","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"PSN Technologies - U3",0,"PSN Technologies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Rainbow Coatings - U3",0,"Rainbow Coatings","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Ramesh Fabrication - U3",0,"Ramesh Fabrication","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Reliance Retail Limited - U3",0,"Reliance Retail Limited","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"S & U Engineering - U3",0,"S & U Engineering","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"S S Enterprises - U3",0,"S S Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Sadhana Hardware and Ply - U3",0,"Sadhana Hardware and Ply","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Sahasra Water Technologies - U3",0,"Sahasra Water Technologies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Sai Ram Food Grade Packaging Industries - U3",0,"Sai Ram Food Grade Packaging Industries","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Saisriharsha Chemudu - U3",0,"Saisriharsha Chemudu","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Sankhya Technosolutions - U3",0,"Sankhya Technosolutions","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Schmalz India Pvt Ltd - U3",0,"Schmalz India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Servomax Industries Pvt Ltd - U3",0,"Servomax Industries Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Shreepal Green Futures Pvt Ltd - U3",0,"Shreepal Green Futures Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Space Interiors India - U3",0,"Space Interiors India","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Spark Glass India - U3",0,"Spark Glass India","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Splendid Floorz & Interiorz - U3",0,"Splendid Floorz & Interiorz","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Sri Rama Krishna Engineering & Fabrication - U3",0,"Sri Rama Krishna Engineering & Fabrication","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Sri Sai Traders - U3",0,"Sri Sai Traders","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Subhash Plywood - U3",0,"Subhash Plywood","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Sunpower Systems & Controls - U3",0,"Sunpower Systems & Controls","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Surya Plywood and Hardware - U3",0,"Surya Plywood and Hardware","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Surya Stationery - U3",0,"Surya Stationery","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Tas Impex - U3",0,"Tas Impex","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Times Internet Limited - U3",0,"Times Internet Limited","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Toyota Material Handling India Pvt Ltd - U3",0,"Toyota Material Handling India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Turel Sales Corporation - U3",0,"Turel Sales Corporation","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Universal Seals - U3",0,"Universal Seals","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"V.I.Ply Industries - U3",0,"V.I.Ply Industries","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Vgchimalgi - U3",0,"Vgchimalgi","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Yash Tooling Systems - U3",0,"Yash Tooling Systems","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Zeenat Glass Aluminum & Upvc & Wardroof - U3",0,"Zeenat Glass Aluminum & Upvc & Wardroof","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Comic Con India Pvt Ltd - U3",0,"Comic Con India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"BHANDARI AGENCIES PVT LTD. - U3",0,"BHANDARI AGENCIES PVT LTD.","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"BHARAT PLY ZONE - U3",0,"BHARAT PLY ZONE","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Daksh Transport Services - U3",0,"Daksh Transport Services","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"GREENS MARKETING SERVICES - U3",0,"GREENS MARKETING SERVICES","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"G.Vasantha Rent Account - U3",0,"G.Vasantha Rent Account","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Kun Motoren Pvt Ltd - U3",0,"Kun Motoren Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Machar Guard - U3",0,"Machar Guard","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"M/S SR MARKETING - U3",0,"M/S SR MARKETING","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Naresh Gollepally - U3",0,"Naresh Gollepally","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"OM SANITERY & PAINTS - U3",0,"OM SANITERY & PAINTS","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Pov Studios and Marketing - U3",0,"Pov Studios and Marketing","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Synergy Interiors - U3",0,"Synergy Interiors","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Others - U3","Payable",0.0,"No","","Sundry Creditors - Others - U3",0
+"Sundry Creditors - Stores & Spares - U3",0,"Sundry Creditors - Stores & Spares","",1,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","",0.0,"No","","Sundry Creditors - U3",0
+"7C Culture - U3",0,"7C Culture","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"A Ahmedally & Co Pvt Ltd - U3",0,"A Ahmedally & Co Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Aarush Plylam Studio - U3",0,"Aarush Plylam Studio","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Abra Enterprises - U3",0,"Abra Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"AKB Lighting Company - U3",0,"AKB Lighting Company","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"AKEMI TECHNOLOGY INDIA PVT.LTD - U3",0,"AKEMI TECHNOLOGY INDIA PVT.LTD","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Ali Khan Glass Works - U3",0,"Ali Khan Glass Works","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"ANAGANDULA SRIKAR - U3",0,"ANAGANDULA SRIKAR","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Andavar Electrical Distributors - U3",0,"Andavar Electrical Distributors","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Andhra Pumps & Motors - U3",0,"Andhra Pumps & Motors","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Apex Hardware Solutions - U3",0,"Apex Hardware Solutions","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"APT Tools & Machinery India Pvt Ltd - U3",0,"APT Tools & Machinery India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Aries Tanks and Vessels Pvt Ltd - U3",0,"Aries Tanks and Vessels Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Arteriors Marketing Services - U3",0,"Arteriors Marketing Services","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Asian Bearings & Tools Corporation - U3",0,"Asian Bearings & Tools Corporation","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Asian hardware & tools co - U3",0,"Asian hardware & tools co","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Balaji Oil Stores - U3",0,"Balaji Oil Stores","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Berger Hesse Wood Coating Pvt Ltd - U3",0,"Berger Hesse Wood Coating Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"BHARAT ELECTRICALS - U3",0,"BHARAT ELECTRICALS","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Blum India Pvt Ltd - U3",0,"Blum India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Caliber Enterprises - U3",0,"Caliber Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Casa Appliancess - U3",0,"Casa Appliancess","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Chanchal Gupta - U3",0,"Chanchal Gupta","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Chanel Ply - U3",0,"Chanel Ply","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Chhariya Furniture - U3",0,"Chhariya Furniture","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"CHOUDHARY PLYWOOD CENTRE-1F - U3",0,"CHOUDHARY PLYWOOD CENTRE-1F","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Cloudvance Technologies Pvt Ltd - U3",0,"Cloudvance Technologies Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"CMB Space - U3",0,"CMB Space","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Confederation of Indian Industry - U3",0,"Confederation of Indian Industry","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Creative Interiors - U3",0,"Creative Interiors","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Dawntech Electronics Pvt Ltd - U3",0,"Dawntech Electronics Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Deccan Switchgears - U3",0,"Deccan Switchgears","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Design Glass & Plywoods - U3",0,"Design Glass & Plywoods","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Dhanalaxmi Trading Company - U3",0,"Dhanalaxmi Trading Company","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Dhariwal Bros - U3",0,"Dhariwal Bros","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Dolby Plyboards Pvt Ltd - U3",0,"Dolby Plyboards Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Elegant Enterprises - U3",0,"Elegant Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Elite Engineers - U3",0,"Elite Engineers","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Empire Furniture - U3",0,"Empire Furniture","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Empire Paint Stores - U3",0,"Empire Paint Stores","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"EN Vision Solutions - U3",0,"EN Vision Solutions","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Evi Finishing India Pvt Ltd - U3",0,"Evi Finishing India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Exquiso Lamination Pvt Ltd - U3",0,"Exquiso Lamination Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"F.K. Enterprises - U3",0,"F.K. Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"FMS Traders - U3",0,"FMS Traders","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Forever Marketing - U3",0,"Forever Marketing","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Funique Composites Pvt Ltd - U3",0,"Funique Composites Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"G.S. Varanasi Enterprises - U3",0,"G.S. Varanasi Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"GD Contractor - U3",0,"GD Contractor","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Global Agencies - U3",0,"Global Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"GMMCO Ltd - U3",0,"GMMCO Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Gripex Packing India Pvt Ltd - U3",0,"Gripex Packing India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"GSK Lighting - U3",0,"GSK Lighting","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Hanuma Enterprises - U3",0,"Hanuma Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Hardware Concepts India Pvt Ltd - U3",0,"Hardware Concepts India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"HQMS Technologies - U3",0,"HQMS Technologies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Hrithvika Enterprises - U3",0,"Hrithvika Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Hyderabad Hardware - U3",0,"Hyderabad Hardware","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Indiana Enterprises - U3",0,"Indiana Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Integrated Abrasive and Machinery - U3",0,"Integrated Abrasive and Machinery","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Integrated Personal Management Systems - U3",0,"Integrated Personal Management Systems","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Jai Shyam Plywood - U3",0,"Jai Shyam Plywood","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Jain Electronics - U3",0,"Jain Electronics","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Jatadhara Exmps - U3",0,"Jatadhara Exmps","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Kaanthi Design Solutions Pvt Ltd - U3",0,"Kaanthi Design Solutions Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Kan Power Rubber Industries - U3",0,"Kan Power Rubber Industries","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Kanchan Plywood Sales - U3",0,"Kanchan Plywood Sales","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Kasyap Timber Traders - U3",0,"Kasyap Timber Traders","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Kbros Aristo Pvt Ltd - U3",0,"Kbros Aristo Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Keerthy Fire Safety Engineers - U3",0,"Keerthy Fire Safety Engineers","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Kiran Enterprises - U3",0,"Kiran Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Koundinya Enterprises - U3",0,"Koundinya Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Koundinya Marketing Pvt Ltd - U3",0,"Koundinya Marketing Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Kraft Wood - U3",0,"Kraft Wood","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Krishna Enterprises - U3",0,"Krishna Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Kulture Interior Infrastructure - U3",0,"Kulture Interior Infrastructure","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Kunal Enterprises - U3",0,"Kunal Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"LAHARIC PRIDE LLP - U3",0,"LAHARIC PRIDE LLP","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Life Style Sofas - U3",0,"Life Style Sofas","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Lifestyle International Pvt Ltd - U3",0,"Lifestyle International Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"LNS Ply Boards Pvt Ltd - U3",0,"LNS Ply Boards Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Lumi Craft Pvt Ltd - U3",0,"Lumi Craft Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Magic Glass - U3",0,"Magic Glass","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Magnum Air Pneumatics - U3",0,"Magnum Air Pneumatics","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Markaz Pneumatics & Hydraulics - U3",0,"Markaz Pneumatics & Hydraulics","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Maruthi Enterprises - U3",0,"Maruthi Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Marvin Lifestyle India Pvt Ltd - U3",0,"Marvin Lifestyle India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Mathaji Panels - U3",0,"Mathaji Panels","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Mega Panel Solutions Llp - U3",0,"Mega Panel Solutions Llp","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Michael Bearings - U3",0,"Michael Bearings","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Miraya Enterprises - U3",0,"Miraya Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"National Industry Needs - U3",0,"National Industry Needs","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Nayan Hardware Pvt Ltd - U3",0,"Nayan Hardware Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"New Reliable Electrical - U3",0,"New Reliable Electrical","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"New United Scales Co - U3",0,"New United Scales Co","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Nissan Hardware - U3",0,"Nissan Hardware","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Padmavathi Enterprises - U3",0,"Padmavathi Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Panam Electro Devices - U3",0,"Panam Electro Devices","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Paran Polymers Pvt Ltd - U3",0,"Paran Polymers Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Patel Timber Depot - U3",0,"Patel Timber Depot","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Patwari Plylams - U3",0,"Patwari Plylams","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Phensta Products - U3",0,"Phensta Products","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Pickel Concept - U3",0,"Pickel Concept","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Plywood Traders - U3",0,"Plywood Traders","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Prakash Lighting - U3",0,"Prakash Lighting","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Prakriti Plylam - U3",0,"Prakriti Plylam","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Preetika Technologies Pvt Ltd - U3",0,"Preetika Technologies Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Prelam Trading Corporation - U3",0,"Prelam Trading Corporation","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"QAR Touch Leather - U3",0,"QAR Touch Leather","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"RADHESHYAM PANEL LLP - U3",0,"RADHESHYAM PANEL LLP","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Raghavendra Agencies - U3",0,"Raghavendra Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Ram Enterprises - U3",0,"Ram Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"RAM Trading - U3",0,"RAM Trading","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Ranas Agencies - U3",0,"Ranas Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Renuka Wood Works - U3",0,"Renuka Wood Works","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"RICHWAVES SPECIALITIES PVT LTD - U3",0,"RICHWAVES SPECIALITIES PVT LTD","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Ridan Powers - U3",0,"Ridan Powers","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Rishabh Marketing - U3",0,"Rishabh Marketing","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Royal Industrial Corporation - U3",0,"Royal Industrial Corporation","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"S.B. Industries - U3",0,"S.B. Industries","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"S.K.Traders - U3",0,"S.K.Traders","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"S.S.Engineering Enterprises - U3",0,"S.S.Engineering Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Safety Solutions - U3",0,"Safety Solutions","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sagar Marble & Granites - U3",0,"Sagar Marble & Granites","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sai Agencies - U3",0,"Sai Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sai Darshan Agencies - U3",0,"Sai Darshan Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sakti Enterprises - U3",0,"Sakti Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Samhara Creative Interiore - U3",0,"Samhara Creative Interiore","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Seating Lifestyle - U3",0,"Seating Lifestyle","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shikhara Enterprises - U3",0,"Shikhara Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shiv Shakti Plywood & Hardware - U3",0,"Shiv Shakti Plywood & Hardware","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shree Abhishek Enterprises - U3",0,"Shree Abhishek Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shree Balaji Trade Mart - U3",0,"Shree Balaji Trade Mart","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shree Mahima Marketing - U3",0,"Shree Mahima Marketing","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shree Ram Laminates - U3",0,"Shree Ram Laminates","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shreeji Enterprises - U3",0,"Shreeji Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shreeji Pactec - U3",0,"Shreeji Pactec","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shri Ram Electric Co - U3",0,"Shri Ram Electric Co","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Siddharth Hardware - U3",0,"Siddharth Hardware","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sidmark Sales Enterprises Pvt Ltd - U3",0,"Sidmark Sales Enterprises Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sirca Paints India Limited - U3",0,"Sirca Paints India Limited","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"SMS Marketing - U3",0,"SMS Marketing","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"SNA Enterprises - U3",0,"SNA Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sree Chandan Enterprises - U3",0,"Sree Chandan Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sree Ganapathy Plylam - U3",0,"Sree Ganapathy Plylam","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sree Shyam Marketing - U3",0,"Sree Shyam Marketing","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Ashapura Enterprises - U3",0,"Sri Ashapura Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Gopal Plywoods - U3",0,"Sri Gopal Plywoods","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Jai Bhavani Enterprises - U3",0,"Sri Jai Bhavani Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Krishna Sanitary & Hardware - U3",0,"Sri Krishna Sanitary & Hardware","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Mallikarjuna Fabrication Works - U3",0,"Sri Mallikarjuna Fabrication Works","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri RKS Plastics - U3",0,"Sri RKS Plastics","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Sai Electrical Works - U3",0,"Sri Sai Electrical Works","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Sai Kiran Rinters - U3",0,"Sri Sai Kiran Rinters","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Shantinath Granite & Marble - U3",0,"Sri Shantinath Granite & Marble","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Veera Bhadreshwara Logistics - U3",0,"Sri Veera Bhadreshwara Logistics","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sri Venkateswara Enterprises - U3",0,"Sri Venkateswara Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Srigopal Plywoods & Laminates Pvt Ltd - U3",0,"Srigopal Plywoods & Laminates Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Srujana Enterprises - U3",0,"Srujana Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"SS Hardware - U3",0,"SS Hardware","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sterling Aircon - U3",0,"Sterling Aircon","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Stone Care Products - U3",0,"Stone Care Products","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"SV Power Tools - U3",0,"SV Power Tools","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Swastik Impex - U3",0,"Swastik Impex","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Swathi Industrial Packs - U3",0,"Swathi Industrial Packs","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Teknovace Wood Coating Pvt Ltd - U3",0,"Teknovace Wood Coating Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Tirupati Marketing - U3",0,"Tirupati Marketing","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Total Solutions and Products - U3",0,"Total Solutions and Products","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"UB Engineering - U3",0,"UB Engineering","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Umiya Agencies - U3",0,"Umiya Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Umiya Plywood and Hardware - U3",0,"Umiya Plywood and Hardware","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Unoteam Software Pvt Ltd - U3",0,"Unoteam Software Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Urban Hive India Pvt Ltd - U3",0,"Urban Hive India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Usha Engineers - U3",0,"Usha Engineers","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Utkarsh Gupta - U3",0,"Utkarsh Gupta","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Utturkars Wood Culture - U3",0,"Utturkars Wood Culture","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"V Space Designer - U3",0,"V Space Designer","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Ved Electricals LLP - U3",0,"Ved Electricals LLP","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Vikas Plywood & Hardware - U3",0,"Vikas Plywood & Hardware","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Vishal Peripherals - U3",0,"Vishal Peripherals","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Vishnu Trading Company - U3",0,"Vishnu Trading Company","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Viswa Interiors Pvt Ltd - U3",0,"Viswa Interiors Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"WE CRAFT INTERIORS - U3",0,"WE CRAFT INTERIORS","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Yogeshwar Enterprises - U3",0,"Yogeshwar Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Zion Lifts Llp - U3",0,"Zion Lifts Llp","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Shadab Ahmer MA- Rent - U3",0,"Shadab Ahmer MA- Rent","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Parana Trade LLP - U3",0,"Parana Trade LLP","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Singh shoppe - U3",0,"Singh shoppe","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sai srinivasa engineering works - U3",0,"Sai srinivasa engineering works","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Material Connection - U3",0,"Material Connection","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"All Home Bharat Platform Pvt Ltd - U3",0,"All Home Bharat Platform Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"DEEPA AGENCIES - U3",0,"DEEPA AGENCIES","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Exide Power Centre - U3",0,"Exide Power Centre","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Jaffer Wooden Legs - U3",0,"Jaffer Wooden Legs","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"JAYSHREEKRUSHNA TRADING CO - U3",0,"JAYSHREEKRUSHNA TRADING CO","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Surekha Yogesh Patil - U3",0,"Surekha Yogesh Patil","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Tholety Future Products - U3",0,"Tholety Future Products","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Talwar Agencies - U3",0,"Talwar Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Stores & Spares - U3","Payable",0.0,"No","","Sundry Creditors - Stores & Spares - U3",0
+"Sundry Creditors - Transport - U3",0,"Sundry Creditors - Transport","",1,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","",0.0,"No","","Sundry Creditors - U3",0
+"Associated Road Carriers Ltd - U3",0,"Associated Road Carriers Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Transport - U3","Payable",0.0,"No","","Sundry Creditors - Transport - U3",0
+"Shree Durga Logistics - U3",0,"Shree Durga Logistics","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Transport - U3","Payable",0.0,"No","","Sundry Creditors - Transport - U3",0
+"Sri Balaji Transport Co - U3",0,"Sri Balaji Transport Co","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Transport - U3","Payable",0.0,"No","","Sundry Creditors - Transport - U3",0
+"Suraj Roadways Corporation - U3",0,"Suraj Roadways Corporation","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - Transport - U3","Payable",0.0,"No","","Sundry Creditors - Transport - U3",0
+"Sundry Creditors Capital Goods - U3",0,"Sundry Creditors Capital Goods","",1,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","",0.0,"No","","Sundry Creditors - U3",0
+"AKSA IT Systems PRIVATE LIMITED - U3",0,"AKSA IT Systems PRIVATE LIMITED","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Aparna Craft Exteriors Pvt Ltd - U3",0,"Aparna Craft Exteriors Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Apcon Equipments Pvt Ltd - U3",0,"Apcon Equipments Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Compresir - U3",0,"Compresir","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Contek Advertising Llp - U3",0,"Contek Advertising Llp","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Dvps Pvt Ltd - U3",0,"Dvps Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Homag India Pvt Ltd - U3",0,"Homag India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Levigo Engineering India Pvt Ltd - U3",0,"Levigo Engineering India Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Saboo Autozone - U3",0,"Saboo Autozone","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Vasu Agencies - U3",0,"Vasu Agencies","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Woodtech Consultants Pvt Ltd - U3",0,"Woodtech Consultants Pvt Ltd","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors Capital Goods - U3","Payable",0.0,"No","","Sundry Creditors Capital Goods - U3",0
+"Neenat Glass Alluminium and Upvc and Wadroof - U3",0,"Neenat Glass Alluminium and Upvc and Wadroof","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","Payable",0.0,"No","","Sundry Creditors - U3",0
+"Nexus HVAC Systems - U3",0,"Nexus HVAC Systems","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","Payable",0.0,"No","","Sundry Creditors - U3",0
+"Yashwanth Enterprises - U3",0,"Yashwanth Enterprises","",0,"Unit-3","Liability","Balance Sheet","INR","Sundry Creditors - U3","Payable",0.0,"No","","Sundry Creditors - U3",0
+"IGST output tax - U3",0,"IGST output tax","",0,"Unit-3","Liability","Balance Sheet","INR","Accounts Payable - U3","",0.0,"No","","Accounts Payable - U3",0
+"Duties and Taxes - U3",0,"Duties and Taxes","",1,"Unit-3","Liability","Balance Sheet","INR","Current Liabilities - U3","",0.0,"No","","",0
+"Input Tax CGST RCM - U3",0,"Input Tax CGST RCM","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",9.0,"No","","",0
+"Input Tax IGST RCM - U3",0,"Input Tax IGST RCM","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",18.0,"No","","",0
+"Input Tax SGST RCM - U3",0,"Input Tax SGST RCM","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",9.0,"No","","",0
+"Output Tax CGST - U3",0,"Output Tax CGST","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",9.0,"No","","",0
+"Output Tax CGST RCM - U3",0,"Output Tax CGST RCM","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",-9.0,"No","","",0
+"Output Tax IGST - U3",0,"Output Tax IGST","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",18.0,"No","","",0
+"Output Tax IGST RCM - U3",0,"Output Tax IGST RCM","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",-18.0,"No","","",0
+"Output Tax SGST - U3",0,"Output Tax SGST","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",9.0,"No","","",0
+"Output Tax SGST RCM - U3",0,"Output Tax SGST RCM","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",-9.0,"No","","",0
+"TDS - U3",0,"TDS","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",0.0,"No","","",0
+"TDS Payable - U3",0,"TDS Payable","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",0.0,"No","","Duties and Taxes - U3",0
+"Customs Duty Payable - U3",0,"Customs Duty Payable","",0,"Unit-3","Liability","Balance Sheet","INR","Duties and Taxes - U3","Tax",0.0,"No","","Duties and Taxes - U3",0
+"Loans (Liabilities) - U3",0,"Loans (Liabilities)","",1,"Unit-3","Liability","Balance Sheet","INR","Current Liabilities - U3","",0.0,"No","","",0
+"Bank Overdraft Account - U3",0,"Bank Overdraft Account","",0,"Unit-3","Liability","Balance Sheet","INR","Loans (Liabilities) - U3","",0.0,"No","","",0
+"Secured Loans - U3",0,"Secured Loans","",0,"Unit-3","Liability","Balance Sheet","INR","Loans (Liabilities) - U3","",0.0,"No","","",0
+"Unsecured Loans - U3",0,"Unsecured Loans","",0,"Unit-3","Liability","Balance Sheet","INR","Loans (Liabilities) - U3","",0.0,"No","","",0
+"Stock Liabilities - U3",0,"Stock Liabilities","",1,"Unit-3","Liability","Balance Sheet","INR","Current Liabilities - U3","",0.0,"No","","",0
+"Stock Received But Not Billed - U3",0,"Stock Received But Not Billed","",0,"Unit-3","Liability","Balance Sheet","INR","Stock Liabilities - U3","Stock Received But Not Billed",0.0,"No","","",0
+"Provisions - U3",0,"Provisions","",1,"Unit-3","Liability","Balance Sheet","INR","Current Liabilities - U3","",0.0,"No","","Current Liabilities - U3",0
+"Duties  & Taxes Payable - U3",0,"Duties  & Taxes Payable","",1,"Unit-3","Liability","Balance Sheet","INR","Provisions - U3","",0.0,"No","","Provisions - U3",0
+"Professional Tax Payable - U3",0,"Professional Tax Payable","",0,"Unit-3","Liability","Balance Sheet","INR","Duties  & Taxes Payable - U3","",0.0,"No","","Duties  & Taxes Payable - U3",0
+"Provident Fund Payable - U3",0,"Provident Fund Payable","",0,"Unit-3","Liability","Balance Sheet","INR","Duties  & Taxes Payable - U3","",0.0,"No","","Duties  & Taxes Payable - U3",0
+"TDS On Contractors Payable - S 194 C - 2% - U3",0,"TDS On Contractors Payable - S 194 C - 2%","",0,"Unit-3","Liability","Balance Sheet","INR","Duties  & Taxes Payable - U3","",0.0,"No","","Duties  & Taxes Payable - U3",0
+"TDS on Purchases - 194Q - U3",0,"TDS on Purchases - 194Q","",0,"Unit-3","Liability","Balance Sheet","INR","Duties  & Taxes Payable - U3","",0.0,"No","","Duties  & Taxes Payable - U3",0
+"TDS Payable (S.194J) - Professional Charges - U3",0,"TDS Payable (S.194J) - Professional Charges","",0,"Unit-3","Liability","Balance Sheet","INR","Duties  & Taxes Payable - U3","",0.0,"No","","Duties  & Taxes Payable - U3",0
+"TDS Payable on Salaries - S 192 - U3",0,"TDS Payable on Salaries - S 192","",0,"Unit-3","Liability","Balance Sheet","INR","Duties  & Taxes Payable - U3","",0.0,"No","","Duties  & Taxes Payable - U3",0
+"TDS Payable on Subcontractors - S 194 C - 1% - U3",0,"TDS Payable on Subcontractors - S 194 C - 1%","",0,"Unit-3","Liability","Balance Sheet","INR","Duties  & Taxes Payable - U3","",0.0,"No","","Duties  & Taxes Payable - U3",0
+"TDS Payable  ( S. 194 I ) - Rent - U3",0,"TDS Payable  ( S. 194 I ) - Rent","",0,"Unit-3","Liability","Balance Sheet","INR","Duties  & Taxes Payable - U3","",0.0,"No","","Duties  & Taxes Payable - U3",0
+"Salaries & Wages Payable - U3",0,"Salaries & Wages Payable","",1,"Unit-3","Liability","Balance Sheet","INR","Provisions - U3","",0.0,"No","","Provisions - U3",0
+"Director-G.Krishnarao - U3",0,"Director-G.Krishnarao","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Nirali Ajmera-Purchase - U3",0,"Nirali Ajmera-Purchase","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Salaries Payable - U3",0,"Salaries Payable","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff  Mohd Asif Uddin - U3",0,"Staff  Mohd Asif Uddin","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Adarsh Singh - U3",0,"Staff - Adarsh Singh","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Aishwarya - U3",0,"Staff - Aishwarya","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Anandita - U3",0,"Staff - Anandita","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Bajarang - U3",0,"Staff - Bajarang","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Basi Reddy - U3",0,"Staff - Basi Reddy","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - D Harini - U3",0,"Staff - D Harini","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Dharmendra Gupta - U3",0,"Staff - Dharmendra Gupta","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Faijuddin - U3",0,"Staff - Faijuddin","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - G Dinesh Kumar Reddy - U3",0,"Staff - G Dinesh Kumar Reddy","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - K Bhaskar Reddy - U3",0,"Staff - K Bhaskar Reddy","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - K.Parimala Devi - U3",0,"Staff - K.Parimala Devi","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Nirali Ajmera - U3",0,"Staff - Nirali Ajmera","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Raju - U3",0,"Staff - Raju","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Sameer - U3",0,"Staff - Sameer","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Sowmya - U3",0,"Staff - Sowmya","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff G Naveen - U3",0,"Staff G Naveen","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff G Neeharikakasyap - U3",0,"Staff G Neeharikakasyap","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff P Nagaraju - U3",0,"Staff P Nagaraju","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff- M Vittal - U3",0,"Staff- M Vittal","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Wages Payable - U3",0,"Wages Payable","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - J Pranay Kumar - U3",0,"Staff - J Pranay Kumar","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff Anil Kumar Bhatia - U3",0,"Staff Anil Kumar Bhatia","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - B Narsimlu - U3",0,"Staff - B Narsimlu","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff- Faisal - U3",0,"Staff- Faisal","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Mohammad Najeeb Khan - U3",0,"Staff - Mohammad Najeeb Khan","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - O Naveen - U3",0,"Staff - O Naveen","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Staff - Wajid - U3",0,"Staff - Wajid","",0,"Unit-3","Liability","Balance Sheet","INR","Salaries & Wages Payable - U3","",0.0,"No","","Salaries & Wages Payable - U3",0
+"Duties & Taxes (GST) - U3",0,"Duties & Taxes (GST)","",0,"Unit-3","Liability","Balance Sheet","INR","Current Liabilities - U3","",0.0,"No","","Current Liabilities - U3",0
+"ESI Contribution-Staff - U3",0,"ESI Contribution-Staff","",0,"Unit-3","Liability","Balance Sheet","INR","Current Liabilities - U3","",0.0,"No","","Current Liabilities - U3",0
+"Branch / Divisions - U3",0,"Branch / Divisions","",1,"Unit-3","Liability","Balance Sheet","INR","Source of Funds (Liabilities) - U3","",0.0,"No","","Source of Funds (Liabilities) - U3",0
+"Unit 1 - MGPL - U3",0,"Unit 1 - MGPL","",0,"Unit-3","Liability","Balance Sheet","INR","Branch / Divisions - U3","",0.0,"No","","Branch / Divisions - U3",0
+"Unit 2 - MGPL - U3",0,"Unit 2 - MGPL","",0,"Unit-3","Liability","Balance Sheet","INR","Branch / Divisions - U3","",0.0,"No","","Branch / Divisions - U3",0
+"Suspense A/c - U3",0,"Suspense A/c","",1,"Unit-3","Liability","Balance Sheet","INR","Source of Funds (Liabilities) - U3","",0.0,"No","","Source of Funds (Liabilities) - U3",0
+"ICICI Suspense A/c - U3",0,"ICICI Suspense A/c","",0,"Unit-3","Liability","Balance Sheet","INR","Suspense A/c - U3","",0.0,"No","","Suspense A/c - U3",0

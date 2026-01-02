@@ -1,0 +1,14 @@
+Purchase Invoice import:
+- If there is a GST entry (I, C, or S-GST), it is a Purchase Invoice.
+Journal Entry import:
+- If there are only two transactions:
+  - If the credit account or its parent account contains "sundry debtor" in its name and
+      - debit account is Bank and then it is a Receipt.
+      - else it's a Credit Note.
+  - If the debit account is supplier (sundry creditor) and
+      - the credit is Bank, then it is a Payment.
+      - else, it is a Debit Note.
+  - If either of the transactions is a child of "Branch / Division", it is Inter Company Journal Entry.
+  - If both the transactions are bank accounts, or one account is cash and the other is bank, it is a Contra Entry.
+- If any of the items has the text "Cash", then it is a Cash Entry.
+- Everything else is a Journal Entry.

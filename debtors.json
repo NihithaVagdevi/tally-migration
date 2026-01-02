@@ -1,0 +1,3168 @@
+[
+    {
+        "gstin": "36BOIPA9793M1Z7",
+        "data": {
+            "gstin": "36BOIPA9793M1Z7",
+            "business_name": "Aakar Granites",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "87/88/89/90/91, Survey No 4/P - 5/P -  6/P",
+                    "address_line2": "Guttala Begumpet, Serlingampally",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500033",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot No 62, Ground Floor",
+                    "address_line2": "Road No 1 & 5, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500008",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "87/88/89/90/91, Survey No 4/P - 5/P -  6/P",
+                "address_line2": "Guttala Begumpet, Serlingampally",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500033",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36CFKPD1886A1ZN",
+        "data": {
+            "gstin": "36CFKPD1886A1ZN",
+            "business_name": "M/S Ab Mines & Minerals",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Sy No 41",
+                    "address_line2": "Chincholi Road, Gouthapur, Tandur",
+                    "city": "Vikarabad",
+                    "state": "Telangana",
+                    "pincode": "501141",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Sy No 41",
+                "address_line2": "Chincholi Road, Gouthapur, Tandur",
+                "city": "Vikarabad",
+                "state": "Telangana",
+                "pincode": "501141",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36BFGPPO490D1ZK",
+        "error": "API failed with status 417"
+    },
+    {
+        "gstin": "36AAPFA8031J1Z8",
+        "data": {
+            "gstin": "36AAPFA8031J1Z8",
+            "business_name": "A Marmo World",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "11-12, Snehapuri Colony",
+                    "address_line2": "Nagole",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500068",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "11-12, Snehapuri Colony",
+                "address_line2": "Nagole",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500068",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAAAA7427L1ZN",
+        "data": {
+            "gstin": "36AAAAA7427L1ZN",
+            "business_name": "Anil Kumar Agarwal and Kamala Devi",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "1-8-304 - 307, Kamala Towers",
+                    "address_line2": "Street No 1, Pattigadda, Hyderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500016",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "1-8-304 - 307, Kamala Towers",
+                "address_line2": "Street No 1, Pattigadda, Hyderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500016",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AJAPK8138Q1ZN",
+        "data": {
+            "gstin": "36AJAPK8138Q1ZN",
+            "business_name": "Apex Hardware Solutions",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "1-3-17/A, Kalasiguda",
+                    "address_line2": "Secunderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500003",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "84, Rao Building",
+                    "address_line2": "Prashanti Nagar, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500072",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "1-3-17/A, Kalasiguda",
+                "address_line2": "Secunderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500003",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36BQCPB0958H1Z2",
+        "data": {
+            "gstin": "36BQCPB0958H1Z2",
+            "business_name": "Aral Stone",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot NO.26, Janakpuri Colony, Karkhana",
+                    "address_line2": "Secunderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500009",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot NO.26, Janakpuri Colony, Karkhana",
+                "address_line2": "Secunderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500009",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AADCA6258L1ZD",
+        "data": {
+            "gstin": "36AADCA6258L1ZD",
+            "business_name": "Archean Marbles & Tiles PVT LTD",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 166, Phase Iii",
+                    "address_line2": "Kamalapuricolony, Srinagar Colony",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500073",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Survey No 398 a Part Of",
+                    "address_line2": "Vattinagulapally Village, Rajendra Nagar",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500091",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot No 165, Phase Ii",
+                    "address_line2": "Kamalapuri Colony, Srinagar Colony",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500073",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "287/1 287/2 288/1 288/2   291",
+                    "address_line2": "Gaganpahad Village, ",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500052",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 166, Phase Iii",
+                "address_line2": "Kamalapuricolony, Srinagar Colony",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500073",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABUFA9246K1ZO",
+        "data": {
+            "gstin": "36ABUFA9246K1ZO",
+            "business_name": "Ar Studio",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 941, 942, Flat No 304, Shraddha Nivas",
+                    "address_line2": "Road No 2/9, Matrusreenagar, Miyapur, Hyderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500049",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 941, 942, Flat No 304, Shraddha Nivas",
+                "address_line2": "Road No 2/9, Matrusreenagar, Miyapur, Hyderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500049",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36BJNPS2060K1ZS",
+        "data": {
+            "gstin": "36BJNPS2060K1ZS",
+            "business_name": "Artistile",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "8-3-231/W/a/1-2/G-3, Ground Floor, Jubilee Ballpark",
+                    "address_line2": "Krishna Nagar  Banjara Hills, Shaikpet Village",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500045",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "8-3-231/W/a/1-2/G-3, Ground Floor, Jubilee Ballpark",
+                "address_line2": "Krishna Nagar  Banjara Hills, Shaikpet Village",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500045",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAOCA6755B1ZL",
+        "data": {
+            "gstin": "36AAOCA6755B1ZL",
+            "business_name": "Auro Infra Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No. 1, Sy.No. 83/1, 21, Galaxy",
+                    "address_line2": "Hyderabad Knowledge City, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500081",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Survey No. 325, 326, 336, 338, 339,340, 341, 342, 343, Chandapur Village, Precast Plant",
+                    "address_line2": "CHANDAPUR VILLAGE, Hathnoora Mandal, Hyderbad",
+                    "city": "Sangareddy",
+                    "state": "Telangana",
+                    "pincode": "502110",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No. 1, Sy.No. 83/1, 21, Galaxy",
+                "address_line2": "Hyderabad Knowledge City, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500081",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABUFA5646B1ZB",
+        "data": {
+            "gstin": "36ABUFA5646B1ZB",
+            "business_name": "Aurobindo Tattva Township Developers LLP",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "1-121/1, Sy NO.66,67",
+                    "address_line2": "Miyapur, Hyderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500049",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy No-125/11/Aa, 125/13/11, 125",
+                    "address_line2": "Taherkhanpet Patanchervu Road, Hyderabad",
+                    "city": "Sangareddy",
+                    "state": "Telangana",
+                    "pincode": "502319",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy 120/122/1",
+                    "address_line2": "Taherkhanpet Patanchervu Road, Hyderabad",
+                    "city": "Sangareddy",
+                    "state": "Telangana",
+                    "pincode": "502319",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "1-121/1, Sy NO.66,67",
+                "address_line2": "Miyapur, Hyderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500049",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ACAPK3315J1ZV",
+        "data": {
+            "gstin": "36ACAPK3315J1ZV",
+            "business_name": "Banjara Marble & Granites.",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot 236, Banjara Marble and Granites",
+                    "address_line2": "Kamlapuri Colony, Srinagar Colony",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500073",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "8-3-833/77, Plot 77",
+                    "address_line2": "Srinagar Colony Road, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500073",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot 236, Banjara Marble and Granites",
+                "address_line2": "Kamlapuri Colony, Srinagar Colony",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500073",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAFHK1441N1Z4",
+        "data": {
+            "gstin": "36AAFHK1441N1Z4",
+            "business_name": "Bhandari Marble World",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Sy No 38  39  41  42 and 43, Plot No. 97 and 98, Sagar Enclave",
+                    "address_line2": "Krmanghat, Bairamalguda, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500079",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy No. 10 ,38, 39, 41,42 and 43, Plot No.1 and 2, Bairamalguda, Sagar Enclave",
+                    "address_line2": "Karmangat, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500079",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Sy No 38  39  41  42 and 43, Plot No. 97 and 98, Sagar Enclave",
+                "address_line2": "Krmanghat, Bairamalguda, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500079",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAECB6122D2Z4",
+        "data": {
+            "gstin": "36AAECB6122D2Z4",
+            "business_name": "Bhargavi Infratech Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 126, G 1, Om Sai Residency, Amar Co-Operative Society",
+                    "address_line2": "Kavuri Hills, Jubileehills",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500033",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 126, G 1, Om Sai Residency, Amar Co-Operative Society",
+                "address_line2": "Kavuri Hills, Jubileehills",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500033",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAFCB6966L1Z3",
+        "data": {
+            "gstin": "36AAFCB6966L1Z3",
+            "business_name": "Bhuyas Infra Ventures Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "8-1-329/1/1/604, Flat No 604, Indigo BLK",
+                    "address_line2": "My Home Rainbow, Tolichowki",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500008",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "8-1-329/1/1/604, Flat No 604, Indigo BLK",
+                "address_line2": "My Home Rainbow, Tolichowki",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500008",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAYFB9052D1Z4",
+        "data": {
+            "gstin": "36AAYFB9052D1Z4",
+            "business_name": "Bizzotto Ceramics",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "H NO.6-171,PLOT NO.4,SURVEY NO.62",
+                    "address_line2": "Peddaamberpet Village, Abdullapurmet Mandal",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "501505",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "H NO.4-12-3",
+                    "address_line2": "Arunodaya Nagar ,Bhagyalatha, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500070",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "H NO.6-171,PLOT NO.4,SURVEY NO.62",
+                "address_line2": "Peddaamberpet Village, Abdullapurmet Mandal",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "501505",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AONPM4863Q1ZY",
+        "data": {
+            "gstin": "36AONPM4863Q1ZY",
+            "business_name": "Clasa Stones",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "4 Part, Green Avenues, Nizampet",
+                    "address_line2": "Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500055",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "4 Part, Green Avenues, Nizampet",
+                "address_line2": "Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500055",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAMFD8821G1Z9",
+        "data": {
+            "gstin": "36AAMFD8821G1Z9",
+            "business_name": "Designtales LLP",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot NO.15, Airforce Officers Welfare Housing Society, Vayupuri",
+                    "address_line2": "Sainikpuri, Secunderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500094",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Flat NO.102, Shreya Blossom, Plot NO.185A, Shreya Blossom",
+                    "address_line2": "Road NO.15A, Jubilee Hills, Hyderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500033",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot NO.15, Airforce Officers Welfare Housing Society, Vayupuri",
+                "address_line2": "Sainikpuri, Secunderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500094",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAGCD1393N1Z9",
+        "data": {
+            "gstin": "36AAGCD1393N1Z9",
+            "business_name": "Divine Surfaces Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Sy No 46/A",
+                    "address_line2": "Srinagar Kanyakumari Highway, Balanagar",
+                    "city": "Mahabubnagar",
+                    "state": "Telangana",
+                    "pincode": "509202",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy No 46a, Sy No 46a Road",
+                    "address_line2": "Balanagar",
+                    "city": "Mahabubnagar",
+                    "state": "Telangana",
+                    "pincode": "509202",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy No 46a, Sy No 46a Road",
+                    "address_line2": "Balanagar",
+                    "city": "Mahabubnagar",
+                    "state": "Telangana",
+                    "pincode": "509202",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy No 11/26, Khanamet Village, 3rd Floor, N SQUARE, Plot No 34B",
+                    "address_line2": "N Convention Road, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500081",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Sy No 46/A",
+                "address_line2": "Srinagar Kanyakumari Highway, Balanagar",
+                "city": "Mahabubnagar",
+                "state": "Telangana",
+                "pincode": "509202",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "37AFZPD5234M1ZT",
+        "data": {
+            "gstin": "37AFZPD5234M1ZT",
+            "business_name": "D R Mart",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Patta No. 327, Survey No. 979-2, Near Adisankara Engineering College",
+                    "address_line2": "Nh-16, Guduru Mandal",
+                    "city": "Sri Potti Sriramulu Nellore",
+                    "state": "Andhra Pradesh",
+                    "pincode": "524101",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Patta No. 327, Survey No. 979-2, Near Adisankara Engineering College",
+                "address_line2": "Nh-16, Guduru Mandal",
+                "city": "Sri Potti Sriramulu Nellore",
+                "state": "Andhra Pradesh",
+                "pincode": "524101",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "29AAGFF6697J1ZN",
+        "data": {
+            "gstin": "29AAGFF6697J1ZN",
+            "business_name": "Futura Stones",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "822, Asra Point",
+                    "address_line2": "8th Block, Bengaluru",
+                    "city": "Bengaluru Urban",
+                    "state": "Karnataka",
+                    "pincode": "560095",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "92, 4, HJS Chamber",
+                    "address_line2": "Convent Road, Bengaluru",
+                    "city": "Bengaluru Urban",
+                    "state": "Karnataka",
+                    "pincode": "560025",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "822, Asra Point",
+                    "address_line2": "80 Feet Road 8th Block, Bengaluru",
+                    "city": "Bengaluru Urban",
+                    "state": "Karnataka",
+                    "pincode": "560095",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "92, Richmond Road",
+                    "address_line2": "Bengaluru",
+                    "city": "Bengaluru Urban",
+                    "state": "Karnataka",
+                    "pincode": "560025",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "822, Asra Point",
+                "address_line2": "8th Block, Bengaluru",
+                "city": "Bengaluru Urban",
+                "state": "Karnataka",
+                "pincode": "560095",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAMFG6837H1Z0",
+        "data": {
+            "gstin": "36AAMFG6837H1Z0",
+            "business_name": "G Group Constructions",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Flat No. 501, May Fair Garden Apartment",
+                    "address_line2": "Road Number 12, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500034",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Flat No. 501, May Fair Garden Apartment",
+                "address_line2": "Road Number 12, ",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500034",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AARFG1769P1ZH",
+        "data": {
+            "gstin": "36AARFG1769P1ZH",
+            "business_name": "GMK Constructions",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Survey No 9, 3rd Floor",
+                    "address_line2": "Cii Green Building Lane, Hitech City, Hyderabad",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500084",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Ground Floor, Laxmi Narasimha Swamy Temple Road",
+                    "address_line2": "Lakshmanapuram",
+                    "city": "Nalgonda",
+                    "state": "Telangana",
+                    "pincode": "508373",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Survey No 9, 3rd Floor",
+                "address_line2": "Cii Green Building Lane, Hitech City, Hyderabad",
+                "city": "Medchal Malkajgiri",
+                "state": "Telangana",
+                "pincode": "500084",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABMPS7181F1Z6",
+        "data": {
+            "gstin": "36ABMPS7181F1Z6",
+            "business_name": "Granite House",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "4-9-101 Mushk Mahal Resedential, Ground",
+                    "address_line2": "Mig-3 Road No 9, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500030",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "4-9-101 Mushk Mahal Resedential, Ground",
+                "address_line2": "Mig-3 Road No 9, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500030",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAXFG774F1ZW",
+        "error": "API failed with status 417"
+    },
+    {
+        "gstin": "36AFZPD5234M1ZV",
+        "data": {
+            "gstin": "36AFZPD5234M1ZV",
+            "business_name": "M/S Gudur Ceramics",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "8-2-418/2, Ground and First Floor",
+                    "address_line2": "Road NO.4, Banjara Hills",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500034",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "8-2-418/2, Ground and First Floor",
+                "address_line2": "Road NO.4, Banjara Hills",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500034",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36EEEPK2761C1ZQ",
+        "data": {
+            "gstin": "36EEEPK2761C1ZQ",
+            "business_name": "Guru Rajendra Granites ",
+            "gst_category": "Registered Regular",
+            "status": "Cancelled",
+            "all_addresses": [
+                {
+                    "address_line1": "H No 2-4-647/3, Samathapuri Colony",
+                    "address_line2": "New Nagole, L B Nagar",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500068",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "H No 2-4-647/3, Samathapuri Colony",
+                "address_line2": "New Nagole, L B Nagar",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500068",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AOTPD9413M1ZD",
+        "data": {
+            "gstin": "36AOTPD9413M1ZD",
+            "business_name": "GVR Infratech",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "H.NO 3-14-80/G/403,flat NO.403",
+                    "address_line2": "Gulmohar Garden, Hyderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500076",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "H.NO 3-14-80/G/403,flat NO.403",
+                "address_line2": "Gulmohar Garden, Hyderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500076",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AACCH0091D1Z1",
+        "data": {
+            "gstin": "36AACCH0091D1Z1",
+            "business_name": "Hallmark Infra Con (India) Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Flat/Unit No. 213, 2nd Floor, Sy No 133, 134, 135",
+                    "address_line2": "Manikonda Village, Gandipet Mandal",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500089",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "SY No 13, 13P",
+                    "address_line2": "Gopana Palli Road, Hyderabad",
+                    "city": "Sangareddy",
+                    "state": "Telangana",
+                    "pincode": "502032",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "SY No. 13, 27P",
+                    "address_line2": "Gopana Palli Road, Hyderabad",
+                    "city": "Sangareddy",
+                    "state": "Telangana",
+                    "pincode": "502032",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Flat/Unit No. 213, 2nd Floor, Sy No 133, 134, 135",
+                "address_line2": "Manikonda Village, Gandipet Mandal",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500089",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "37AABCH3435J1ZL",
+        "data": {
+            "gstin": "37AABCH3435J1ZL",
+            "business_name": "Happy Castles Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Sy.No.973, Bluland",
+                    "address_line2": "Chandragiri Mandal, Mallayapalle",
+                    "city": "Tirupati",
+                    "state": "Andhra Pradesh",
+                    "pincode": "517101",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Sy.No.973, Bluland",
+                "address_line2": "Chandragiri Mandal, Mallayapalle",
+                "city": "Tirupati",
+                "state": "Andhra Pradesh",
+                "pincode": "517101",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAACH2682J1ZH",
+        "data": {
+            "gstin": "36AAACH2682J1ZH",
+            "business_name": "Hilton Tobaccos Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Survey No96, Survey No  96",
+                    "address_line2": "Secunderabad",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500014",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "5-9-12, 2, H1,samrat Complex",
+                    "address_line2": "Rbi Road, Saifabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500001",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Survey No96, Survey No  96",
+                "address_line2": "Secunderabad",
+                "city": "Medchal Malkajgiri",
+                "state": "Telangana",
+                "pincode": "500014",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABYPB1579L2ZZ",
+        "data": {
+            "gstin": "36ABYPB1579L2ZZ",
+            "business_name": "HMB Granites",
+            "gst_category": "Registered Regular",
+            "status": "Cancelled",
+            "all_addresses": [
+                {
+                    "address_line1": "Villa No 177, HMB Granites",
+                    "address_line2": "Kompally, Gundla Pochampally",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500014",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Villa No 177, HMB Granites",
+                "address_line2": "Kompally, Gundla Pochampally",
+                "city": "Medchal Malkajgiri",
+                "state": "Telangana",
+                "pincode": "500014",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AGPPB8032N1Z1",
+        "data": {
+            "gstin": "36AGPPB8032N1Z1",
+            "business_name": "Gautam  Bhansali",
+            "gst_category": "Registered Regular",
+            "status": "Cancelled"
+        },
+        "exception": null
+    },
+    {
+        "gstin": "37AADCH0059A1Z4",
+        "data": {
+            "gstin": "37AADCH0059A1Z4",
+            "business_name": "Hues Granites Private Limited",
+            "gst_category": "SEZ",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No.26, Building Product SEZ",
+                    "address_line2": "Apiic Growth Centre, Annangi Village Maddipadu Md",
+                    "city": "Prakasam",
+                    "state": "Andhra Pradesh",
+                    "pincode": "523211",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No.26, Building Product SEZ",
+                "address_line2": "Apiic Growth Centre, Annangi Village Maddipadu Md",
+                "city": "Prakasam",
+                "state": "Andhra Pradesh",
+                "pincode": "523211",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAKF11815K1Z9",
+        "error": "API failed with status 417"
+    },
+    {
+        "gstin": "36AGTPC5946J1ZV",
+        "data": {
+            "gstin": "36AGTPC5946J1ZV",
+            "business_name": "DR Infra & Developers",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "402, 4th, Alaknanda",
+                    "address_line2": "Matrusri Nagar, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500049",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "402, 4th, Alaknanda",
+                "address_line2": "Matrusri Nagar, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500049",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36EUUPK0397G1Z1",
+        "data": {
+            "gstin": "36EUUPK0397G1Z1",
+            "business_name": "Jai Shree Balaji Stonex",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Sy No13/1, Maheshwaram",
+                    "address_line2": "Tukkuguda",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "501359",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy No 2/2/2, Almasguda, Almasguda",
+                    "address_line2": "Orr Ring Road, Maheshwaram",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "501359",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Sy No13/1, Maheshwaram",
+                "address_line2": "Tukkuguda",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "501359",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AIAPP4873C1ZB",
+        "data": {
+            "gstin": "36AIAPP4873C1ZB",
+            "business_name": "Krishna Enterprises",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "SHOP.NO.GA-18,8,7,6,5,4, SY.NO.404, Chaitanya Towers",
+                    "address_line2": "Prasanthinagar, Ie Kukatpally",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500072",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Survey No.2/A/A",
+                    "address_line2": "Kanchi Gachibowli Road, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500075",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "GHMC No. 12-1-325/a/2",
+                    "address_line2": "Asif Nagar, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500028",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "H.NO.5-5-33/24C/NR, Industrial Development Area",
+                    "address_line2": "Prasanthinagar, Hyderabad",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500072",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "SHOP.NO.GA-18,8,7,6,5,4, SY.NO.404, Chaitanya Towers",
+                "address_line2": "Prasanthinagar, Ie Kukatpally",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500072",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36BXKPS0898A2Z5",
+        "data": {
+            "gstin": "36BXKPS0898A2Z5",
+            "business_name": "Harish Traders",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "8/3/231/a/64",
+                    "address_line2": "Sri Krishna Nagar, Yousufguda",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500073",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot No 176, Green Bawarchi Restarent Lane Opp Iyengar Bakery",
+                    "address_line2": "Kamalapuri Colony Phase Ii",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500045",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot No  22 Part",
+                    "address_line2": "Prem Nagar, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500049",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "8/3/231/a/64",
+                "address_line2": "Sri Krishna Nagar, Yousufguda",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500073",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AALFK3139R1ZN",
+        "data": {
+            "gstin": "36AALFK3139R1ZN",
+            "business_name": "KVS Granite",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No-163",
+                    "address_line2": "Matrusrinagar, Miyapur",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500034",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No-163",
+                "address_line2": "Matrusrinagar, Miyapur",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500034",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36BHAPC5644L1ZC",
+        "data": {
+            "gstin": "36BHAPC5644L1ZC",
+            "business_name": "Living Stone",
+            "gst_category": "Registered Regular",
+            "status": "Cancelled",
+            "all_addresses": [
+                {
+                    "address_line1": "H.NO.2-38/A/9",
+                    "address_line2": "Madhapur Road, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500081",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "H.NO.2-38/A/9",
+                "address_line2": "Madhapur Road, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500081",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ADGPN0100K1ZX",
+        "data": {
+            "gstin": "36ADGPN0100K1ZX",
+            "business_name": "Madhusudan Granites",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "4-8-149/2/1, Sai Nagar",
+                    "address_line2": "Attapur Rajendra Nagar",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500077",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "4-8-149/2/1, Sai Nagar",
+                "address_line2": "Attapur Rajendra Nagar",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500077",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36CQWPK9792H1ZQ",
+        "data": {
+            "gstin": "36CQWPK9792H1ZQ",
+            "business_name": "Mahaveer Stone Mart",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Pillar No 255, Ground",
+                    "address_line2": "Attapur, Rajendernagar",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500048",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Pillar No 255, Ground",
+                "address_line2": "Attapur, Rajendernagar",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500048",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36BAVPS7026N1ZP",
+        "data": {
+            "gstin": "36BAVPS7026N1ZP",
+            "business_name": "M/S Mangalam Grani Mart",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 03, Sneshapuri Colony, Sy No 109",
+                    "address_line2": "Nagole, Hyderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500035",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "179, Hmda Layout",
+                    "address_line2": "Uppal Bhagat, Hyderabad",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500039",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "H No:  3-61/212, Plot No: 212 & 213 Part",
+                    "address_line2": "Chengicherla Village, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500039",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 03, Sneshapuri Colony, Sy No 109",
+                "address_line2": "Nagole, Hyderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500035",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ACWPV1914E1Z8",
+        "data": {
+            "gstin": "36ACWPV1914E1Z8",
+            "business_name": "Medini Enterprises",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "6-233/1,2,5 and 6/103, 1st Floor, Sri Durga Estate",
+                    "address_line2": "Bank Colony, Suchitra",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500014",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "6-233/1,2,5 and 6/103, 1st Floor, Sri Durga Estate",
+                "address_line2": "Bank Colony, Suchitra",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500014",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AEHPK0406P1ZE",
+        "data": {
+            "gstin": "36AEHPK0406P1ZE",
+            "business_name": "Swaroopa Rudraraju",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 265-E, Ground Floor",
+                    "address_line2": "Road No-10, Jubilee Hills",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500033",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 265-E, Ground Floor",
+                "address_line2": "Road No-10, Jubilee Hills",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500033",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36CHKPS5699N3Z0",
+        "data": {
+            "gstin": "36CHKPS5699N3Z0",
+            "business_name": "M/S. Ishaanaa Interiors",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "H.NO. 8-2-120/120/1",
+                    "address_line2": "Road No 10 , Noor Nagar, Banjara Hills",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500034",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "H.No. 12-6-19/3/5, Beside NKNR Garden",
+                    "address_line2": "Pillar No. 848, Vivek Nagar, Kukatpally, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500072",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "H.NO. 8-2-120/120/1",
+                "address_line2": "Road No 10 , Noor Nagar, Banjara Hills",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500034",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AATFN3419K1ZR",
+        "data": {
+            "gstin": "36AATFN3419K1ZR",
+            "business_name": "Naira Enterprises",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Door NO.1-126/40/304, Flat NO.304, Bhavani Residency",
+                    "address_line2": "Pochammagadda, Kompally",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500055",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "3-73-2a, Sy no.198/10/2",
+                    "address_line2": "Sarampally, ",
+                    "city": "Kamareddy",
+                    "state": "Telangana",
+                    "pincode": "503111",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "H.NO.8-3-237/4/B, Laxmi Narasimha Nagar",
+                    "address_line2": "Yousuf Guda Road, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500045",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Door NO.1-126/40/304, Flat NO.304, Bhavani Residency",
+                "address_line2": "Pochammagadda, Kompally",
+                "city": "Medchal Malkajgiri",
+                "state": "Telangana",
+                "pincode": "500055",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AADFN6314P1ZX",
+        "data": {
+            "gstin": "36AADFN6314P1ZX",
+            "business_name": "Navakar Granites and Marbles",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "H.NO. 7-4-110/1/2, SY.NO. 221, Gaganpahad Village, Rajendra Nagar Mandal",
+                    "address_line2": "UnnGAGANPAHADamed Road, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500052",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy. No. 321, H.NO. 7-4-110/1/2",
+                    "address_line2": "Gaganpahad Village, Rajendra Nagar Mandal",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500052",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "S.Y. No. 668, Open Plot, Ac. 1-20 GTS",
+                    "address_line2": "Sathamrai, Shamshabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "501218",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "H.NO. 7-4-110/1/2, SY.NO. 221, Gaganpahad Village, Rajendra Nagar Mandal",
+                "address_line2": "UnnGAGANPAHADamed Road, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500052",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36BKSPB9626E1ZX",
+        "data": {
+            "gstin": "36BKSPB9626E1ZX",
+            "business_name": "M/S  New Rahul Granites & Marbles",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 1 Sy No N7 7/1 to 12, Defence Colony, Madhav Nagar",
+                    "address_line2": "Karmanghat, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500079",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "8-5-255/115",
+                    "address_line2": "DEFENCE COLONY, Bairamalguda, Saroornagar, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500079",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 1 Sy No N7 7/1 to 12, Defence Colony, Madhav Nagar",
+                "address_line2": "Karmanghat, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500079",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "08ECUPS5126M1ZN",
+        "data": {
+            "gstin": "08ECUPS5126M1ZN",
+            "business_name": "New Saraswat Handicrafts",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No.40, Khasra No. 346-1, Vikas Nagar",
+                    "address_line2": "Mohanpura Road, Kishangarh",
+                    "city": "Ajmer",
+                    "state": "Rajasthan",
+                    "pincode": "305801",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No.40, Khasra No. 346-1, Vikas Nagar",
+                "address_line2": "Mohanpura Road, Kishangarh",
+                "city": "Ajmer",
+                "state": "Rajasthan",
+                "pincode": "305801",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AATFN100HIZG",
+        "error": "API failed with status 417"
+    },
+    {
+        "gstin": "36AAFCN6274K1Z0",
+        "data": {
+            "gstin": "36AAFCN6274K1Z0",
+            "business_name": "Novel Logitech Corporation Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "24,25,26, Fabcity Road",
+                    "address_line2": "Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "501359",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "24,25,26, Fabcity Road",
+                "address_line2": "Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "501359",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AWZPL6556B1Z0",
+        "data": {
+            "gstin": "36AWZPL6556B1Z0",
+            "business_name": "Paisly",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "306, Venkat Enclave",
+                    "address_line2": "Whitefield BP Marg, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500084",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "306, Venkat Enclave",
+                "address_line2": "Whitefield BP Marg, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500084",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABEFP9662L1ZJ",
+        "data": {
+            "gstin": "36ABEFP9662L1ZJ",
+            "business_name": "Paraa Atelier LLP",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "1-89/24,PLOTNO.6A,SY NO.53,54",
+                    "address_line2": "Guttala Begumpet,madhapur, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500081",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "1-89/24,PLOTNO.6A,SY NO.53,54",
+                "address_line2": "Guttala Begumpet,madhapur, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500081",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ACUPP4680M1ZM",
+        "data": {
+            "gstin": "36ACUPP4680M1ZM",
+            "business_name": "Poddar Granites",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 19, Sy No 137",
+                    "address_line2": "Nagole Village, L B Nagar",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500035",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot NO.20",
+                    "address_line2": "Bank Colony, Hyderabad",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500068",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 19, Sy No 137",
+                "address_line2": "Nagole Village, L B Nagar",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500035",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ACEPL4423A1Z6",
+        "data": {
+            "gstin": "36ACEPL4423A1Z6",
+            "business_name": "M/S Pioneer Modular Seatings",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Shed No 5/B, Road No 9  Ida",
+                    "address_line2": "Nacharam,hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500076",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot No 4/34, Sy No. 519",
+                    "address_line2": "Balapur, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "501510",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Shed No 5/B, Road No 9  Ida",
+                "address_line2": "Nacharam,hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500076",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABXFM5265B1ZX",
+        "data": {
+            "gstin": "36ABXFM5265B1ZX",
+            "business_name": "M/S.POLO Marketing",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "1-4-200/170-C",
+                    "address_line2": "Eswaripuri Colony, Hyderabad",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500062",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "1-4-200/170-C",
+                "address_line2": "Eswaripuri Colony, Hyderabad",
+                "city": "Medchal Malkajgiri",
+                "state": "Telangana",
+                "pincode": "500062",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AFZPD5234M1ZV",
+        "data": {
+            "gstin": "36AFZPD5234M1ZV",
+            "business_name": "M/S Gudur Ceramics",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "8-2-418/2, Ground and First Floor",
+                    "address_line2": "Road NO.4, Banjara Hills",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500034",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "8-2-418/2, Ground and First Floor",
+                "address_line2": "Road NO.4, Banjara Hills",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500034",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AGDPG0214B1ZD",
+        "data": {
+            "gstin": "36AGDPG0214B1ZD",
+            "business_name": "Prasad Gudapati",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "1-182/Br/G-2",
+                    "address_line2": "Madhava Nagar, Miyapur",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500049",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "1-182/Br/G-2",
+                "address_line2": "Madhava Nagar, Miyapur",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500049",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "37ABCFP8597Q1Z1",
+        "data": {
+            "gstin": "37ABCFP8597Q1Z1",
+            "business_name": "PVR Infra",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "30/177-106, Gopal Nagar",
+                    "address_line2": "Revenue Wardno 30, ",
+                    "city": "Nandyal",
+                    "state": "Andhra Pradesh",
+                    "pincode": "518502",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "30/177-106, Gopal Nagar",
+                "address_line2": "Revenue Wardno 30, ",
+                "city": "Nandyal",
+                "state": "Andhra Pradesh",
+                "pincode": "518502",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAYFB9052D1Z4",
+        "data": {
+            "gstin": "36AAYFB9052D1Z4",
+            "business_name": "Bizzotto Ceramics",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "H NO.6-171,PLOT NO.4,SURVEY NO.62",
+                    "address_line2": "Peddaamberpet Village, Abdullapurmet Mandal",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "501505",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "H NO.4-12-3",
+                    "address_line2": "Arunodaya Nagar ,Bhagyalatha, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500070",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "H NO.6-171,PLOT NO.4,SURVEY NO.62",
+                "address_line2": "Peddaamberpet Village, Abdullapurmet Mandal",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "501505",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36APXPK7615K2Z3",
+        "data": {
+            "gstin": "36APXPK7615K2Z3",
+            "business_name": "Rajendra Granite",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Survey No 37, Nemaragomula Village, Grampananchyat Bibinagar",
+                    "address_line2": "Bhuvanagiri, Yadadri Bhuvanagiri",
+                    "city": "Yadadri Bhuvanagiri",
+                    "state": "Telangana",
+                    "pincode": "508126",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Survey No 37, Nemaragomula Village, Grampananchyat Bibinagar",
+                "address_line2": "Bhuvanagiri, Yadadri Bhuvanagiri",
+                "city": "Yadadri Bhuvanagiri",
+                "state": "Telangana",
+                "pincode": "508126",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ACHPK7418H1ZH",
+        "data": {
+            "gstin": "36ACHPK7418H1ZH",
+            "business_name": "Rajendra Granite Industries",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "SYNO.37, Nemargomla Village",
+                    "address_line2": "Bibinagar Mandal",
+                    "city": "Nalgonda",
+                    "state": "Telangana",
+                    "pincode": "508126",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "SYNO.37, Nemargomla Village",
+                "address_line2": "Bibinagar Mandal",
+                "city": "Nalgonda",
+                "state": "Telangana",
+                "pincode": "508126",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AFZPD5234M1ZV",
+        "data": {
+            "gstin": "36AFZPD5234M1ZV",
+            "business_name": "M/S Gudur Ceramics",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "8-2-418/2, Ground and First Floor",
+                    "address_line2": "Road NO.4, Banjara Hills",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500034",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "8-2-418/2, Ground and First Floor",
+                "address_line2": "Road NO.4, Banjara Hills",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500034",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AGYPR5252P2Z7",
+        "data": {
+            "gstin": "36AGYPR5252P2Z7",
+            "business_name": "Hr Traders",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot NO.6A, SY.NO.53, Guttalabegumpet",
+                    "address_line2": "Hyderabad, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500081",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot NO.6A, SY.NO.53, Guttalabegumpet",
+                "address_line2": "Hyderabad, ",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500081",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AOAPS7016Q1ZE",
+        "data": {
+            "gstin": "36AOAPS7016Q1ZE",
+            "business_name": "Rishis Touchstone",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No. 180, Svy No. 35",
+                    "address_line2": "GundlaPochampally Road, Kompally",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500014",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No. 180, Svy No. 35",
+                "address_line2": "GundlaPochampally Road, Kompally",
+                "city": "Medchal Malkajgiri",
+                "state": "Telangana",
+                "pincode": "500014",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABEFR3779E1ZY",
+        "data": {
+            "gstin": "36ABEFR3779E1ZY",
+            "business_name": "Rivaa",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "2-48/2/13, 4th Floor, Farz Business Center",
+                    "address_line2": "Telecom Nagar, Gachibowli",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500032",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "2-48/2/13, 4th Floor, Farz Business Center",
+                "address_line2": "Telecom Nagar, Gachibowli",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500032",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABEFR3779E1ZY",
+        "data": {
+            "gstin": "36ABEFR3779E1ZY",
+            "business_name": "Rivaa",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "2-48/2/13, 4th Floor, Farz Business Center",
+                    "address_line2": "Telecom Nagar, Gachibowli",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500032",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "2-48/2/13, 4th Floor, Farz Business Center",
+                "address_line2": "Telecom Nagar, Gachibowli",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500032",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "08DFHPP1098N1ZP",
+        "data": {
+            "gstin": "08DFHPP1098N1ZP",
+            "business_name": "Roshni Handicraft and Border Patti",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 92, Bajrang Colony, Madanganj",
+                    "address_line2": "Kishangarh",
+                    "city": "Ajmer",
+                    "state": "Rajasthan",
+                    "pincode": "305802",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 92, Bajrang Colony, Madanganj",
+                "address_line2": "Kishangarh",
+                "city": "Ajmer",
+                "state": "Rajasthan",
+                "pincode": "305802",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "08ECUPS5126M1ZN",
+        "data": {
+            "gstin": "08ECUPS5126M1ZN",
+            "business_name": "New Saraswat Handicrafts",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No.40, Khasra No. 346-1, Vikas Nagar",
+                    "address_line2": "Mohanpura Road, Kishangarh",
+                    "city": "Ajmer",
+                    "state": "Rajasthan",
+                    "pincode": "305801",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No.40, Khasra No. 346-1, Vikas Nagar",
+                "address_line2": "Mohanpura Road, Kishangarh",
+                "city": "Ajmer",
+                "state": "Rajasthan",
+                "pincode": "305801",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "08ASCPS8293B1ZH",
+        "data": {
+            "gstin": "08ASCPS8293B1ZH",
+            "business_name": "Saraswat Marble and Handicrafts",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No F-39",
+                    "address_line2": "RIICO Industrial Area KISHANGARH-I II PHASE, Kishangarh",
+                    "city": "Ajmer",
+                    "state": "Rajasthan",
+                    "pincode": "305801",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No F-39",
+                "address_line2": "RIICO Industrial Area KISHANGARH-I II PHASE, Kishangarh",
+                "city": "Ajmer",
+                "state": "Rajasthan",
+                "pincode": "305801",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAJCS4112K1ZA",
+        "data": {
+            "gstin": "36AAJCS4112K1ZA",
+            "business_name": "Scientia Infocom India Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Iind Floor, Iind Floor, Surya Towers",
+                    "address_line2": "S.P Road, Secunderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500003",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Iind Floor, Iind Floor, Surya Towers",
+                "address_line2": "S.P Road, Secunderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500003",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AONPB4035K1ZX",
+        "data": {
+            "gstin": "36AONPB4035K1ZX",
+            "business_name": "Shree Anjani Granites & Marbles",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 10, Kailash Hills, Mahadevapuram Main Road",
+                    "address_line2": "Gajularamaram, Hyderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500055",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 10, Kailash Hills, Mahadevapuram Main Road",
+                "address_line2": "Gajularamaram, Hyderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500055",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36APGPB6391G1ZW",
+        "data": {
+            "gstin": "36APGPB6391G1ZW",
+            "business_name": "Shree Chamunda Granite",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No 178/F Hmda Saraswathi Colony Uppal, Uppal",
+                    "address_line2": "Uppal Main Road, Hyderabad",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500039",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No 178/F Hmda Saraswathi Colony Uppal, Uppal",
+                "address_line2": "Uppal Main Road, Hyderabad",
+                "city": "Medchal Malkajgiri",
+                "state": "Telangana",
+                "pincode": "500039",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "27ABFPB9820K1ZK",
+        "data": {
+            "gstin": "27ABFPB9820K1ZK",
+            "business_name": "Shri  Charbhuja  Marble  and  Granites",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Rs No 1281/2",
+                    "address_line2": "Opp Jain Mandir, Shiroli",
+                    "city": "Kolhapur",
+                    "state": "Maharashtra",
+                    "pincode": "416122",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Rs No 1281/2",
+                "address_line2": "Opp Jain Mandir, Shiroli",
+                "city": "Kolhapur",
+                "state": "Maharashtra",
+                "pincode": "416122",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AEVFS2883N1ZW",
+        "data": {
+            "gstin": "36AEVFS2883N1ZW",
+            "business_name": "Shri Krishna Impex Marbles & Granites",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Sy No 351/U Vattinagulapally Village, Gram Panchayat Office Vattingulapally",
+                    "address_line2": "Vattinagulapalley Villge  Gangipet, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500075",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Sy No 351/U Vattinagulapally Village, Gram Panchayat Office Vattingulapally",
+                "address_line2": "Vattinagulapalley Villge  Gangipet, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500075",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABPCS3141R1ZL",
+        "data": {
+            "gstin": "36ABPCS3141R1ZL",
+            "business_name": "Sindhansh Constructions Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Plot No-695",
+                    "address_line2": "Road Number 37, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500018",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Plot No-695",
+                "address_line2": "Road Number 37, ",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500018",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAWCS1257Q1ZD",
+        "data": {
+            "gstin": "36AAWCS1257Q1ZD",
+            "business_name": "Skill Promoters Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "8-2-592 and 593, City Center",
+                    "address_line2": "Road No 1, Banjara Hills",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500034",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Survey No 38p,39p,40p,41p,42p,48p,49,50,51 and 53",
+                    "address_line2": "Gachibowli Road, Kothaguda Village, Serilingampally Mandal",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500084",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "8-2-592 and 593, City Center",
+                "address_line2": "Road No 1, Banjara Hills",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500034",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ACQFS1284G1ZR",
+        "data": {
+            "gstin": "36ACQFS1284G1ZR",
+            "business_name": "SNS Tile Bazar",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "4-60/20 and 4-60/21",
+                    "address_line2": "Nagole, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500068",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "8-3-833/26/1, Phase-Ii",
+                    "address_line2": "Kamalapuri Colony, Extension of Srinagar, Hyderabad",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500045",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "PLOT NOs 30 and 43, Thattiannaram Village",
+                    "address_line2": "Abdullapurmet Mandal",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500068",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot No 83, Survey No 92, Ward No 2, Block No 4",
+                    "address_line2": "Arunodaya Colony, Nagole",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500068",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot No 7 7/a 8/a 11 11/A",
+                    "address_line2": "Kammubegum Maktha Thattiannaram Village, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500068",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy.No. 579/P, 592/P",
+                    "address_line2": "Abdullapurmet Revenue Mandal, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "501505",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "4-60/20 and 4-60/21",
+                "address_line2": "Nagole, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500068",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ADBFS5312D1ZH",
+        "data": {
+            "gstin": "36ADBFS5312D1ZH",
+            "business_name": "Sri Chakra Projects",
+            "gst_category": "Registered Regular",
+            "status": "Cancelled",
+            "all_addresses": [
+                {
+                    "address_line1": "Sy No 115 Plot No 16",
+                    "address_line2": "Kukatpally, ",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500072",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Sy No 115 Plot No 16",
+                "address_line2": "Kukatpally, ",
+                "city": "Medchal Malkajgiri",
+                "state": "Telangana",
+                "pincode": "500072",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "37ABGPO1979H1Z8",
+        "data": {
+            "gstin": "37ABGPO1979H1Z8",
+            "business_name": "Sri Granites and Marbles",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Flat No.3A, 3rd Floor, Sri Vijayalakshmi Enclave",
+                    "address_line2": "Tarakarama Nagar, ",
+                    "city": "Guntur",
+                    "state": "Andhra Pradesh",
+                    "pincode": "522006",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "235,235/1,235/3, Empty Ground",
+                    "address_line2": "JKC College Road, ",
+                    "city": "Guntur",
+                    "state": "Andhra Pradesh",
+                    "pincode": "522006",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Flat No.3A, 3rd Floor, Sri Vijayalakshmi Enclave",
+                "address_line2": "Tarakarama Nagar, ",
+                "city": "Guntur",
+                "state": "Andhra Pradesh",
+                "pincode": "522006",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36BKPPD5926C1Z7",
+        "data": {
+            "gstin": "36BKPPD5926C1Z7",
+            "business_name": "Sri Lakshmi Venkateshwara Enterprises",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "200, Mig",
+                    "address_line2": "Nallagandla",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500019",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Sy No-680/Aa/1/1/2, Ground Floor, Sri Lakshmi Venkateswara Bulidings",
+                    "address_line2": "Jinnaram, Hyderabad",
+                    "city": "Sangareddy",
+                    "state": "Telangana",
+                    "pincode": "502319",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "200, Mig",
+                "address_line2": "Nallagandla",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500019",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AADFM1388C1ZH",
+        "data": {
+            "gstin": "36AADFM1388C1ZH",
+            "business_name": "M/S Sri Rama & Company",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "15-2-481",
+                    "address_line2": "Kishan Gunj, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500012",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "15-2-481",
+                "address_line2": "Kishan Gunj, ",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500012",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ALJPB6975H1ZT",
+        "data": {
+            "gstin": "36ALJPB6975H1ZT",
+            "business_name": "Shree  Siva Sai  Micro  Industries",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "37, 3rd Floor, Sravanthi Kalyani",
+                    "address_line2": "Bhagyanagar Colony, Kukatpally",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500072",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "37, 3rd Floor, Sravanthi Kalyani",
+                "address_line2": "Bhagyanagar Colony, Kukatpally",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500072",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AARCS7681K1ZE",
+        "data": {
+            "gstin": "36AARCS7681K1ZE",
+            "business_name": "Sriven Informatics India Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Flat No.401, Plot No.129/A, PJR Arcade",
+                    "address_line2": "Sri Sai Nagar Nizampet X Roads, Hydernagar, Kukatpally, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500072",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Flat No.401, Plot No.129/A, PJR Arcade",
+                "address_line2": "Sri Sai Nagar Nizampet X Roads, Hydernagar, Kukatpally, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500072",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "29AHYPD8863D1ZP",
+        "data": {
+            "gstin": "29AHYPD8863D1ZP",
+            "business_name": "Sri Vijaya Marketing",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "No 10,1st Main, Shubh Enclave",
+                    "address_line2": "Kasavanahalli Village, Bangalore",
+                    "city": "Bengaluru Urban",
+                    "state": "Karnataka",
+                    "pincode": "560103",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "No 10,1st Main, Shubh Enclave",
+                "address_line2": "Kasavanahalli Village, Bangalore",
+                "city": "Bengaluru Urban",
+                "state": "Karnataka",
+                "pincode": "560103",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAUCS6389R1ZU",
+        "data": {
+            "gstin": "36AAUCS6389R1ZU",
+            "business_name": "Stoneplus Enterprises Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "1-98/1/Jsic/709, 7th Floor, Jain Sadguru Images Capital Park",
+                    "address_line2": "Image Gardens Road, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500081",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "1-98/1/Jsic/709, 7th Floor, Jain Sadguru Images Capital Park",
+                "address_line2": "Image Gardens Road, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500081",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36ABLCS1303F1ZM",
+        "data": {
+            "gstin": "36ABLCS1303F1ZM",
+            "business_name": "Studio Elements Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "17w, Silver Rock Buzz Quarter",
+                    "address_line2": "Plot No 123, 124, 145 Survey No 107,108, Hyderabad",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500089",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "17w, Silver Rock Buzz Quarter",
+                "address_line2": "Plot No 123, 124, 145 Survey No 107,108, Hyderabad",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500089",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "37ABJCS4591H1ZU",
+        "data": {
+            "gstin": "37ABJCS4591H1ZU",
+            "business_name": "Surabhiunited Toll Restaurants Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "1, Above Tangutur Toll Plaza",
+                    "address_line2": "Nh 16, Tangutur",
+                    "city": "Prakasam",
+                    "state": "Andhra Pradesh",
+                    "pincode": "523274",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "1, Above Tangutur Toll Plaza",
+                "address_line2": "Nh 16, Tangutur",
+                "city": "Prakasam",
+                "state": "Andhra Pradesh",
+                "pincode": "523274",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36FADPS8544F1ZB",
+        "data": {
+            "gstin": "36FADPS8544F1ZB",
+            "business_name": "Touchstone",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "PLOT No. 174, 175, 176, SURVEY No. 35P",
+                    "address_line2": "Aparna Palm Grove, KOMPALLY Village",
+                    "city": "Medchal Malkajgiri",
+                    "state": "Telangana",
+                    "pincode": "500014",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "PLOT No. 174, 175, 176, SURVEY No. 35P",
+                "address_line2": "Aparna Palm Grove, KOMPALLY Village",
+                "city": "Medchal Malkajgiri",
+                "state": "Telangana",
+                "pincode": "500014",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AASHP2526C1Z5",
+        "data": {
+            "gstin": "36AASHP2526C1Z5",
+            "business_name": "Vadhu One",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "15-6-538/8, 2nd Floor",
+                    "address_line2": "Begum Bazar, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500012",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "15-6-538/8, 2nd Floor",
+                "address_line2": "Begum Bazar, ",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500012",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAHFV8633K2ZK",
+        "data": {
+            "gstin": "36AAHFV8633K2ZK",
+            "business_name": "Vasantha Vihar",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "H.NO.12-1-465/1, Fathulguda Village, Saroor Nagar, L.B Nagar Muncipality",
+                    "address_line2": "Nagole, Hyderabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500035",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "H.NO.12-1-465/1, Fathulguda Village, Saroor Nagar, L.B Nagar Muncipality",
+                "address_line2": "Nagole, Hyderabad",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500035",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "37AAGCV5830Q1ZL",
+        "data": {
+            "gstin": "37AAGCV5830Q1ZL",
+            "business_name": "Vihari Auto Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "43-2-61/1, Daba Kottu Centre",
+                    "address_line2": "Ajith Singh Nagar, Vijayawada",
+                    "city": "Krishna",
+                    "state": "Andhra Pradesh",
+                    "pincode": "520015",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "43-2-61/1, Daba Kottu Center",
+                    "address_line2": "Ajithsingh Nagar, Vijayawada",
+                    "city": "Krishna",
+                    "state": "Andhra Pradesh",
+                    "pincode": "520015",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "77-87/1-14, Opp Chikitsa Hospital",
+                    "address_line2": "Nunna Road",
+                    "city": "Krishna",
+                    "state": "Andhra Pradesh",
+                    "pincode": "520015",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "77-87/1-114, Nunna Road",
+                    "address_line2": "Opp Chikitsa Hospital, Nunna, Vijayawada",
+                    "city": "Krishna",
+                    "state": "Andhra Pradesh",
+                    "pincode": "520015",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "75-12-33, Bank Center Building",
+                    "address_line2": "Besides HP Petrol Bunk Bhavanipuram, Vijayawada",
+                    "city": "Krishna",
+                    "state": "Andhra Pradesh",
+                    "pincode": "520012",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "4-11, Peddakomera Gram Panchayat",
+                    "address_line2": "Tiruvuru Road, Gampalagudem",
+                    "city": "Krishna",
+                    "state": "Andhra Pradesh",
+                    "pincode": "521403",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "15/99",
+                    "address_line2": "Mylavaram, ",
+                    "city": "NTR",
+                    "state": "Andhra Pradesh",
+                    "pincode": "521230",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Door No 26-3-121",
+                    "address_line2": "NRP Road, Vijayawada",
+                    "city": "NTR",
+                    "state": "Andhra Pradesh",
+                    "pincode": "520003",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "43-106/1-59/10",
+                    "address_line2": "Indira Nayak Nagar, Vijayawada",
+                    "city": "NTR",
+                    "state": "Andhra Pradesh",
+                    "pincode": "520015",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "43-2-61/1, Daba Kottu Centre",
+                "address_line2": "Ajith Singh Nagar, Vijayawada",
+                "city": "Krishna",
+                "state": "Andhra Pradesh",
+                "pincode": "520015",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAGFV0263J2Z1",
+        "data": {
+            "gstin": "36AAGFV0263J2Z1",
+            "business_name": "Vinayaka Constructions",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "6-2-256, Subash Nagar",
+                    "address_line2": "Nizamabad",
+                    "city": "Nizamabad",
+                    "state": "Telangana",
+                    "pincode": "503002",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "6-2-256, Subash Nagar",
+                "address_line2": "Nizamabad",
+                "city": "Nizamabad",
+                "state": "Telangana",
+                "pincode": "503002",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AABCV6422B1ZP",
+        "data": {
+            "gstin": "36AABCV6422B1ZP",
+            "business_name": "Visista Insurance Broking Services Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "177, Phase 2",
+                    "address_line2": "Kamalapuri Colony, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500073",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "177, Phase 2",
+                "address_line2": "Kamalapuri Colony, ",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "pincode": "500073",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AACCW2231J1ZF",
+        "data": {
+            "gstin": "36AACCW2231J1ZF",
+            "business_name": "Workenstein Collaborativespaces Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Survey NO.13, 1st Floor, Western Pearl",
+                    "address_line2": "Kondapur, Serilingampally",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500084",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "No.6-3-252/2, 1-5, Sriram Nest",
+                    "address_line2": "Mega City,Irrumanzil, ",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500082",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot No.1,2,3,4, 5th Floor, Western Aqua, Survey No.8, Kondapur Village",
+                    "address_line2": "Serilingampally Mandal, Ranga Reddy District",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500081",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "C3,20,21,Sector II, All, Cyber Crown",
+                    "address_line2": "Hudatechno Enclave, Madhapur, Serelingampally",
+                    "city": "Rangareddy",
+                    "state": "Telangana",
+                    "pincode": "500081",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Plot No.1,2,3,4, Survey no.8, 12th Floor, Western Aqua",
+                    "address_line2": "Hitech City, White Fields, Kondapur",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500081",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Survey NO.13, 1st Floor, Western Pearl",
+                "address_line2": "Kondapur, Serilingampally",
+                "city": "Rangareddy",
+                "state": "Telangana",
+                "pincode": "500084",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "36AAACY4913B1ZN",
+        "data": {
+            "gstin": "36AAACY4913B1ZN",
+            "business_name": "Yalavarthi Granites and Furniture Private Limited",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "Survey NO.148, Toopran Mandal, Venkatapur",
+                    "address_line2": "Patti Village, Medak",
+                    "city": "Medak",
+                    "state": "Telangana",
+                    "pincode": "502334",
+                    "country": "India"
+                },
+                {
+                    "address_line1": "Survey NO.99/1",
+                    "address_line2": "Mamidipally Village, Shamshabad",
+                    "city": "Hyderabad",
+                    "state": "Telangana",
+                    "pincode": "500108",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "Survey NO.148, Toopran Mandal, Venkatapur",
+                "address_line2": "Patti Village, Medak",
+                "city": "Medak",
+                "state": "Telangana",
+                "pincode": "502334",
+                "country": "India"
+            }
+        },
+        "exception": null
+    },
+    {
+        "gstin": "37AADFY5506E1Z7",
+        "data": {
+            "gstin": "37AADFY5506E1Z7",
+            "business_name": "Yuvika Infra and Trade India LLP",
+            "gst_category": "Registered Regular",
+            "status": "Active",
+            "all_addresses": [
+                {
+                    "address_line1": "40-9/1-18, First Floor",
+                    "address_line2": "Benz Circle, Vasavya Nagar, Vijayawada",
+                    "city": "NTR",
+                    "state": "Andhra Pradesh",
+                    "pincode": "520010",
+                    "country": "India"
+                }
+            ],
+            "permanent_address": {
+                "address_line1": "40-9/1-18, First Floor",
+                "address_line2": "Benz Circle, Vasavya Nagar, Vijayawada",
+                "city": "NTR",
+                "state": "Andhra Pradesh",
+                "pincode": "520010",
+                "country": "India"
+            }
+        },
+        "exception": null
+    }
+]
